@@ -132,3 +132,4 @@
 {"at": "2026-11-29T00:55:12+00:00", "from_level": "operational", "headline": "Service Issue - Object Storage - EU-central (Frankfurt) (+1 more)", "name": "Akamai Linode", "slug": "linode", "to_level": "degraded"}
 {"at": "2026-11-29T02:55:05+00:00", "from_level": "operational", "headline": "Bitbucket Cloud - Packages Maintenance", "name": "Bitbucket", "slug": "bitbucket", "to_level": "maintenance"}
 {"at": "2026-11-29T04:56:47+00:00", "from_level": "maintenance", "headline": "All Systems Operational", "name": "Bitbucket", "slug": "bitbucket", "to_level": "operational"}
+{"at": "2026-11-29T06:53:04+00:00", "from_level": "degraded", "headline": "Service Issue - Object Storage - EU-central (Frankfurt) (+1 more)", "name": "Akamai Linode", "slug": "linode", "to_level": "operational"}
