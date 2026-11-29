@@ -129,3 +129,4 @@
 {"at": "2026-11-28T08:43:49+00:00", "from_level": "maintenance", "headline": "Status feed returned HTTP 403", "name": "Fastly", "slug": "fastly", "to_level": "unknown"}
 {"at": "2026-11-28T09:37:31+00:00", "from_level": "major_outage", "headline": "Changes to Cloudflare Workers are not producing Event Subscription events", "name": "Cloudflare", "slug": "cloudflare", "to_level": "partial_outage"}
 {"at": "2026-11-28T09:37:31+00:00", "from_level": "unknown", "headline": "Third-Party Vulnerability Disclosure \u2013 php2shell (CVE-2026-109618 & CVE-2026-109619) (+3 more)", "name": "Fastly", "slug": "fastly", "to_level": "maintenance"}
+{"at": "2026-11-29T00:55:12+00:00", "from_level": "operational", "headline": "Service Issue - Object Storage - EU-central (Frankfurt) (+1 more)", "name": "Akamai Linode", "slug": "linode", "to_level": "degraded"}
