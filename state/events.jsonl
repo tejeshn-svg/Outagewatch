@@ -143,3 +143,5 @@
 {"at": "2026-12-02T07:49:16+00:00", "from_level": "unknown", "headline": "Operational", "name": "GitLab", "slug": "gitlab", "to_level": "operational"}
 {"at": "2026-12-02T10:14:56+00:00", "from_level": "operational", "headline": "Database views may fail to load", "name": "Notion", "slug": "notion", "to_level": "degraded"}
 {"at": "2026-12-02T12:27:52+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "Notion", "slug": "notion", "to_level": "operational"}
+{"at": "2026-12-02T16:54:16+00:00", "from_level": "operational", "headline": "Incident with Webhooks and Actions", "name": "GitHub", "slug": "github", "to_level": "major_outage"}
+{"at": "2026-12-02T16:54:16+00:00", "from_level": "operational", "headline": "Elevated latency and timeouts on Events API", "name": "1Password", "slug": "1password", "to_level": "degraded"}

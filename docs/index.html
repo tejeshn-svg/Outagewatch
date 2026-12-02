@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OutageWatch &middot; 5 issues</title>
+  <title>OutageWatch &middot; 7 issues</title>
   <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
@@ -34,19 +34,19 @@
 <!-- ===== Summary bar: the single most important element on the page ===== -->
 <section class="summary alarm">
   <div class="summary-count">
-    <strong>5</strong>
+    <strong>7</strong>
     <span>issues</span>
   </div>
   <div class="summary-body">
     
-      
-      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, Amazon Web Services, SendGrid, Twilio, Zoom</p>
+      <p><span class="dot" style="background:#d03b3b"></span><b>Outage:</b> GitHub</p>
+      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, 1Password, Amazon Web Services, SendGrid, Twilio, Zoom</p>
       <p><span class="dot" style="background:#6b7280"></span><b>Maintenance:</b> Fastly</p>
       
     
   </div>
   <div class="summary-meta">
-    <span id="checked" data-ts="2026-12-02T14:51:47+00:00">last checked 2026-12-02T14:51:47+00:00</span>
+    <span id="checked" data-ts="2026-12-02T16:54:16+00:00">last checked 2026-12-02T16:54:16+00:00</span>
     <span>33 monitored</span>
   </div>
 </section>
@@ -98,6 +98,39 @@
 <section class="grid" id="grid">
   
   <article class="card service"
+           data-level="major_outage"
+           data-tags="DevTools"
+           data-issue="1">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">G</span>
+      <div class="service-id">
+        <h2>GitHub</h2>
+        <a class="service-url" href="https://www.githubstatus.com" target="_blank" rel="noopener">www.githubstatus.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #d03b3b">
+        <span class="badge-icon" aria-hidden="true">✖</span>Service Outage
+      </span>
+    </div>
+
+    <p class="headline">Incident with Webhooks and Actions</p>
+
+    
+    <ul class="incidents">
+      
+        <li><a href="https://stspg.io/1vhl5mtky7g3" target="_blank" rel="noopener">Incident with Webhooks and Actions</a> <em>critical</em></li>
+      
+      
+    </ul>
+    
+
+    <div class="tags">
+      <span class="tag">DevTools</span>
+      <span class="tag since">since 16:54Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
            data-level="partial_outage"
            data-tags="Network,CDN"
            data-issue="1">
@@ -127,6 +160,39 @@
     <div class="tags">
       <span class="tag">Network</span><span class="tag">CDN</span>
       <span class="tag since">since 09:37Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
+           data-level="degraded"
+           data-tags="Security"
+           data-issue="1">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">1</span>
+      <div class="service-id">
+        <h2>1Password</h2>
+        <a class="service-url" href="https://status.1password.com" target="_blank" rel="noopener">status.1password.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #fab219">
+        <span class="badge-icon" aria-hidden="true">▲</span>Degraded Performance
+      </span>
+    </div>
+
+    <p class="headline">Elevated latency and timeouts on Events API</p>
+
+    
+    <ul class="incidents">
+      
+        <li><a href="https://stspg.io/md3jcv788mdg" target="_blank" rel="noopener">Elevated latency and timeouts on Events API</a> <em>minor</em></li>
+      
+      
+    </ul>
+    
+
+    <div class="tags">
+      <span class="tag">Security</span>
+      <span class="tag since">since 16:54Z</span>
     </div>
   </article>
   
@@ -181,18 +247,18 @@
       </span>
     </div>
 
-    <p class="headline">SMS Delivery Delays from Twilio to Claro Colombia (+6 more)</p>
+    <p class="headline">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines (+4 more)</p>
 
     
     <ul class="incidents">
       
-        <li><a href="https://stspg.io/wy365lhqj8y3" target="_blank" rel="noopener">SMS Delivery Delays from Twilio to Claro Colombia</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/tbsjgc4grpsw" target="_blank" rel="noopener">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</a> <em>minor</em></li>
       
         <li><a href="https://stspg.io/xzzcxt21qznq" target="_blank" rel="noopener">SMS Delivery Delays from Twilio Alphanumeric Sender Type to MTS Russia</a> <em>minor</em></li>
       
         <li><a href="https://stspg.io/8gnhykvbr6sg" target="_blank" rel="noopener">SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to MTN Yemen</a> <em>minor</em></li>
       
-      <li class="more">+4 more</li>
+      <li class="more">+2 more</li>
     </ul>
     
 
@@ -218,18 +284,18 @@
       </span>
     </div>
 
-    <p class="headline">SMS Delivery Delays from Twilio to Claro Colombia (+6 more)</p>
+    <p class="headline">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines (+4 more)</p>
 
     
     <ul class="incidents">
       
-        <li><a href="https://stspg.io/wy365lhqj8y3" target="_blank" rel="noopener">SMS Delivery Delays from Twilio to Claro Colombia</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/tbsjgc4grpsw" target="_blank" rel="noopener">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</a> <em>minor</em></li>
       
         <li><a href="https://stspg.io/xzzcxt21qznq" target="_blank" rel="noopener">SMS Delivery Delays from Twilio Alphanumeric Sender Type to MTS Russia</a> <em>minor</em></li>
       
         <li><a href="https://stspg.io/8gnhykvbr6sg" target="_blank" rel="noopener">SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to MTN Yemen</a> <em>minor</em></li>
       
-      <li class="more">+4 more</li>
+      <li class="more">+2 more</li>
     </ul>
     
 
@@ -310,34 +376,6 @@
     <div class="tags">
       <span class="tag">Network</span><span class="tag">CDN</span>
       <span class="tag since">since 09:37Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
-           data-level="operational"
-           data-tags="Security"
-           data-issue="0">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">1</span>
-      <div class="service-id">
-        <h2>1Password</h2>
-        <a class="service-url" href="https://status.1password.com" target="_blank" rel="noopener">status.1password.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #0ca30c">
-        <span class="badge-icon" aria-hidden="true">●</span>Operational
-      </span>
-    </div>
-
-    <p class="headline">All Systems Operational</p>
-
-    
-      <p class="noissues">No recent issues</p>
-    
-
-    <div class="tags">
-      <span class="tag">Security</span>
-      <span class="tag since">since 18:35Z</span>
     </div>
   </article>
   
@@ -623,34 +661,6 @@
     <div class="tags">
       <span class="tag">SaaS</span>
       <span class="tag since">since 21:43Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
-           data-level="operational"
-           data-tags="DevTools"
-           data-issue="0">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">G</span>
-      <div class="service-id">
-        <h2>GitHub</h2>
-        <a class="service-url" href="https://www.githubstatus.com" target="_blank" rel="noopener">www.githubstatus.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #0ca30c">
-        <span class="badge-icon" aria-hidden="true">●</span>Operational
-      </span>
-    </div>
-
-    <p class="headline">All Systems Operational</p>
-
-    
-      <p class="noissues">No recent issues</p>
-    
-
-    <div class="tags">
-      <span class="tag">DevTools</span>
-      <span class="tag since">since 17:23Z</span>
     </div>
   </article>
   
