@@ -141,3 +141,4 @@
 {"at": "2026-12-02T03:25:02+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "OpenAI", "slug": "openai", "to_level": "operational"}
 {"at": "2026-12-02T05:37:16+00:00", "from_level": "operational", "headline": "Could not reach status feed (ConnectionError)", "name": "GitLab", "slug": "gitlab", "to_level": "unknown"}
 {"at": "2026-12-02T07:49:16+00:00", "from_level": "unknown", "headline": "Operational", "name": "GitLab", "slug": "gitlab", "to_level": "operational"}
+{"at": "2026-12-02T10:14:56+00:00", "from_level": "operational", "headline": "Database views may fail to load", "name": "Notion", "slug": "notion", "to_level": "degraded"}
