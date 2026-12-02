@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OutageWatch &middot; 8 issues</title>
+  <title>OutageWatch &middot; 6 issues</title>
   <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
@@ -34,19 +34,19 @@
 <!-- ===== Summary bar: the single most important element on the page ===== -->
 <section class="summary alarm">
   <div class="summary-count">
-    <strong>8</strong>
+    <strong>6</strong>
     <span>issues</span>
   </div>
   <div class="summary-body">
     
-      <p><span class="dot" style="background:#d03b3b"></span><b>Outage:</b> GitHub</p>
-      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> 1Password, Cloudflare, Amazon Web Services, MongoDB Atlas, SendGrid, Twilio, Zoom</p>
+      
+      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> 1Password, Cloudflare, Amazon Web Services, SendGrid, Twilio, Zoom</p>
       <p><span class="dot" style="background:#6b7280"></span><b>Maintenance:</b> Fastly</p>
       
     
   </div>
   <div class="summary-meta">
-    <span id="checked" data-ts="2026-12-02T18:46:49+00:00">last checked 2026-12-02T18:46:49+00:00</span>
+    <span id="checked" data-ts="2026-12-02T20:50:31+00:00">last checked 2026-12-02T20:50:31+00:00</span>
     <span>33 monitored</span>
   </div>
 </section>
@@ -98,39 +98,6 @@
 <section class="grid" id="grid">
   
   <article class="card service"
-           data-level="major_outage"
-           data-tags="DevTools"
-           data-issue="1">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">G</span>
-      <div class="service-id">
-        <h2>GitHub</h2>
-        <a class="service-url" href="https://www.githubstatus.com" target="_blank" rel="noopener">www.githubstatus.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #d03b3b">
-        <span class="badge-icon" aria-hidden="true">✖</span>Service Outage
-      </span>
-    </div>
-
-    <p class="headline">Incident with Webhooks and Actions</p>
-
-    
-    <ul class="incidents">
-      
-        <li><a href="https://stspg.io/1vhl5mtky7g3" target="_blank" rel="noopener">Incident with Webhooks and Actions</a> <em>critical</em></li>
-      
-      
-    </ul>
-    
-
-    <div class="tags">
-      <span class="tag">DevTools</span>
-      <span class="tag since">since 16:54Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
            data-level="partial_outage"
            data-tags="Security"
            data-issue="1">
@@ -179,10 +146,12 @@
       </span>
     </div>
 
-    <p class="headline">Changes to Cloudflare Workers are not producing Event Subscription events</p>
+    <p class="headline">Network Performance Issues in Dallas–Fort Worth (+1 more)</p>
 
     
     <ul class="incidents">
+      
+        <li><a href="https://www.cloudflarestatus.com/incidents/90i6uc320kvj" target="_blank" rel="noopener">Network Performance Issues in Dallas–Fort Worth</a> <em>minor</em></li>
       
         <li><a href="https://www.cloudflarestatus.com/incidents/0ocqieaifg7h" target="_blank" rel="noopener">Changes to Cloudflare Workers are not producing Event Subscription events</a> <em>minor</em></li>
       
@@ -233,43 +202,6 @@
   
   <article class="card service"
            data-level="degraded"
-           data-tags="Database"
-           data-issue="1">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">M</span>
-      <div class="service-id">
-        <h2>MongoDB Atlas</h2>
-        <a class="service-url" href="https://status.mongodb.com" target="_blank" rel="noopener">status.mongodb.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #fab219">
-        <span class="badge-icon" aria-hidden="true">▲</span>Degraded Performance
-      </span>
-    </div>
-
-    <p class="headline">Stream Processing in Degraded State (+2 more)</p>
-
-    
-    <ul class="incidents">
-      
-        <li><a href="https://stspg.io/kjp6yp8ks1m1" target="_blank" rel="noopener">Stream Processing in Degraded State</a> <em>minor</em></li>
-      
-        <li><a href="https://stspg.io/kb281r3jc86n" target="_blank" rel="noopener">Degraded Atlas Login</a> <em>minor</em></li>
-      
-        <li><a href="https://stspg.io/jwd31x8yx3q5" target="_blank" rel="noopener">Impaired Cluster operations in AWS me-central-1 and AWS me-south-1</a> <em>major</em></li>
-      
-      
-    </ul>
-    
-
-    <div class="tags">
-      <span class="tag">Database</span>
-      <span class="tag since">since 18:46Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
-           data-level="degraded"
            data-tags="Email"
            data-issue="1">
     <div class="service-head">
@@ -284,18 +216,18 @@
       </span>
     </div>
 
-    <p class="headline">SMS Delivery Delays from Twilio Alphanumeric Sender Type to MTS Russia (+4 more)</p>
+    <p class="headline">SMS Delivery Receipt Delays from Twilio Alphanumeric Sender IDs to MTS Russia (+7 more)</p>
 
     
     <ul class="incidents">
       
-        <li><a href="https://stspg.io/xzzcxt21qznq" target="_blank" rel="noopener">SMS Delivery Delays from Twilio Alphanumeric Sender Type to MTS Russia</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/xzzcxt21qznq" target="_blank" rel="noopener">SMS Delivery Receipt Delays from Twilio Alphanumeric Sender IDs to MTS Russia</a> <em>minor</em></li>
+      
+        <li><a href="https://stspg.io/fp7gy6dmzbck" target="_blank" rel="noopener">SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Viettel Vietnam</a> <em>minor</em></li>
       
         <li><a href="https://stspg.io/tbsjgc4grpsw" target="_blank" rel="noopener">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</a> <em>minor</em></li>
       
-        <li><a href="https://stspg.io/8gnhykvbr6sg" target="_blank" rel="noopener">SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to MTN Yemen</a> <em>minor</em></li>
-      
-      <li class="more">+2 more</li>
+      <li class="more">+5 more</li>
     </ul>
     
 
@@ -321,18 +253,18 @@
       </span>
     </div>
 
-    <p class="headline">SMS Delivery Delays from Twilio Alphanumeric Sender Type to MTS Russia (+4 more)</p>
+    <p class="headline">SMS Delivery Receipt Delays from Twilio Alphanumeric Sender IDs to MTS Russia (+7 more)</p>
 
     
     <ul class="incidents">
       
-        <li><a href="https://stspg.io/xzzcxt21qznq" target="_blank" rel="noopener">SMS Delivery Delays from Twilio Alphanumeric Sender Type to MTS Russia</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/xzzcxt21qznq" target="_blank" rel="noopener">SMS Delivery Receipt Delays from Twilio Alphanumeric Sender IDs to MTS Russia</a> <em>minor</em></li>
+      
+        <li><a href="https://stspg.io/fp7gy6dmzbck" target="_blank" rel="noopener">SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric and Long Codes to Viettel Vietnam</a> <em>minor</em></li>
       
         <li><a href="https://stspg.io/tbsjgc4grpsw" target="_blank" rel="noopener">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</a> <em>minor</em></li>
       
-        <li><a href="https://stspg.io/8gnhykvbr6sg" target="_blank" rel="noopener">SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to MTN Yemen</a> <em>minor</em></li>
-      
-      <li class="more">+2 more</li>
+      <li class="more">+5 more</li>
     </ul>
     
 
@@ -708,6 +640,39 @@
     <div class="service-head">
       <span class="avatar" aria-hidden="true">G</span>
       <div class="service-id">
+        <h2>GitHub</h2>
+        <a class="service-url" href="https://www.githubstatus.com" target="_blank" rel="noopener">www.githubstatus.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #0ca30c">
+        <span class="badge-icon" aria-hidden="true">●</span>Operational
+      </span>
+    </div>
+
+    <p class="headline">Incident with Webhooks and Actions</p>
+
+    
+    <ul class="incidents">
+      
+        <li><a href="https://stspg.io/1vhl5mtky7g3" target="_blank" rel="noopener">Incident with Webhooks and Actions</a> <em>critical</em></li>
+      
+      
+    </ul>
+    
+
+    <div class="tags">
+      <span class="tag">DevTools</span>
+      <span class="tag since">since 20:50Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
+           data-level="operational"
+           data-tags="DevTools"
+           data-issue="0">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">G</span>
+      <div class="service-id">
         <h2>GitLab</h2>
         <a class="service-url" href="https://api.status.io/1.0/status/5b36dc6502d06804c08349f7" target="_blank" rel="noopener">api.status.io/1.0/status/5b36dc6502d06804c08349f7</a>
       </div>
@@ -894,6 +859,41 @@
     <div class="tags">
       <span class="tag">MSFT</span><span class="tag">SaaS</span>
       <span class="tag since">since 21:43Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
+           data-level="operational"
+           data-tags="Database"
+           data-issue="0">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">M</span>
+      <div class="service-id">
+        <h2>MongoDB Atlas</h2>
+        <a class="service-url" href="https://status.mongodb.com" target="_blank" rel="noopener">status.mongodb.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #0ca30c">
+        <span class="badge-icon" aria-hidden="true">●</span>Operational
+      </span>
+    </div>
+
+    <p class="headline">Stream Processing in Degraded State (+1 more)</p>
+
+    
+    <ul class="incidents">
+      
+        <li><a href="https://stspg.io/kjp6yp8ks1m1" target="_blank" rel="noopener">Stream Processing in Degraded State</a> <em>minor</em></li>
+      
+        <li><a href="https://stspg.io/jwd31x8yx3q5" target="_blank" rel="noopener">Impaired Cluster operations in AWS me-central-1 and AWS me-south-1</a> <em>major</em></li>
+      
+      
+    </ul>
+    
+
+    <div class="tags">
+      <span class="tag">Database</span>
+      <span class="tag since">since 20:50Z</span>
     </div>
   </article>
   

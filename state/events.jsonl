@@ -147,3 +147,5 @@
 {"at": "2026-12-02T16:54:16+00:00", "from_level": "operational", "headline": "Elevated latency and timeouts on Events API", "name": "1Password", "slug": "1password", "to_level": "degraded"}
 {"at": "2026-12-02T18:46:49+00:00", "from_level": "degraded", "headline": "Elevated latency and timeouts on Events API", "name": "1Password", "slug": "1password", "to_level": "partial_outage"}
 {"at": "2026-12-02T18:46:49+00:00", "from_level": "operational", "headline": "Stream Processing in Degraded State (+2 more)", "name": "MongoDB Atlas", "slug": "mongodb", "to_level": "degraded"}
+{"at": "2026-12-02T20:50:31+00:00", "from_level": "major_outage", "headline": "Incident with Webhooks and Actions", "name": "GitHub", "slug": "github", "to_level": "operational"}
+{"at": "2026-12-02T20:50:31+00:00", "from_level": "degraded", "headline": "Stream Processing in Degraded State (+1 more)", "name": "MongoDB Atlas", "slug": "mongodb", "to_level": "operational"}
