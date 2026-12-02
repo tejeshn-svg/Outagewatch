@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OutageWatch &middot; 7 issues</title>
+  <title>OutageWatch &middot; 8 issues</title>
   <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
@@ -34,19 +34,19 @@
 <!-- ===== Summary bar: the single most important element on the page ===== -->
 <section class="summary alarm">
   <div class="summary-count">
-    <strong>7</strong>
+    <strong>8</strong>
     <span>issues</span>
   </div>
   <div class="summary-body">
     
       <p><span class="dot" style="background:#d03b3b"></span><b>Outage:</b> GitHub</p>
-      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, 1Password, Amazon Web Services, SendGrid, Twilio, Zoom</p>
+      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> 1Password, Cloudflare, Amazon Web Services, MongoDB Atlas, SendGrid, Twilio, Zoom</p>
       <p><span class="dot" style="background:#6b7280"></span><b>Maintenance:</b> Fastly</p>
       
     
   </div>
   <div class="summary-meta">
-    <span id="checked" data-ts="2026-12-02T16:54:16+00:00">last checked 2026-12-02T16:54:16+00:00</span>
+    <span id="checked" data-ts="2026-12-02T18:46:49+00:00">last checked 2026-12-02T18:46:49+00:00</span>
     <span>33 monitored</span>
   </div>
 </section>
@@ -132,6 +132,39 @@
   
   <article class="card service"
            data-level="partial_outage"
+           data-tags="Security"
+           data-issue="1">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">1</span>
+      <div class="service-id">
+        <h2>1Password</h2>
+        <a class="service-url" href="https://status.1password.com" target="_blank" rel="noopener">status.1password.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #ec835a">
+        <span class="badge-icon" aria-hidden="true">◆</span>Partial Outage
+      </span>
+    </div>
+
+    <p class="headline">Elevated latency and timeouts on Events API</p>
+
+    
+    <ul class="incidents">
+      
+        <li><a href="https://stspg.io/md3jcv788mdg" target="_blank" rel="noopener">Elevated latency and timeouts on Events API</a> <em>major</em></li>
+      
+      
+    </ul>
+    
+
+    <div class="tags">
+      <span class="tag">Security</span>
+      <span class="tag since">since 18:46Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
+           data-level="partial_outage"
            data-tags="Network,CDN"
            data-issue="1">
     <div class="service-head">
@@ -160,39 +193,6 @@
     <div class="tags">
       <span class="tag">Network</span><span class="tag">CDN</span>
       <span class="tag since">since 09:37Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
-           data-level="degraded"
-           data-tags="Security"
-           data-issue="1">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">1</span>
-      <div class="service-id">
-        <h2>1Password</h2>
-        <a class="service-url" href="https://status.1password.com" target="_blank" rel="noopener">status.1password.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #fab219">
-        <span class="badge-icon" aria-hidden="true">▲</span>Degraded Performance
-      </span>
-    </div>
-
-    <p class="headline">Elevated latency and timeouts on Events API</p>
-
-    
-    <ul class="incidents">
-      
-        <li><a href="https://stspg.io/md3jcv788mdg" target="_blank" rel="noopener">Elevated latency and timeouts on Events API</a> <em>minor</em></li>
-      
-      
-    </ul>
-    
-
-    <div class="tags">
-      <span class="tag">Security</span>
-      <span class="tag since">since 16:54Z</span>
     </div>
   </article>
   
@@ -233,6 +233,43 @@
   
   <article class="card service"
            data-level="degraded"
+           data-tags="Database"
+           data-issue="1">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">M</span>
+      <div class="service-id">
+        <h2>MongoDB Atlas</h2>
+        <a class="service-url" href="https://status.mongodb.com" target="_blank" rel="noopener">status.mongodb.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #fab219">
+        <span class="badge-icon" aria-hidden="true">▲</span>Degraded Performance
+      </span>
+    </div>
+
+    <p class="headline">Stream Processing in Degraded State (+2 more)</p>
+
+    
+    <ul class="incidents">
+      
+        <li><a href="https://stspg.io/kjp6yp8ks1m1" target="_blank" rel="noopener">Stream Processing in Degraded State</a> <em>minor</em></li>
+      
+        <li><a href="https://stspg.io/kb281r3jc86n" target="_blank" rel="noopener">Degraded Atlas Login</a> <em>minor</em></li>
+      
+        <li><a href="https://stspg.io/jwd31x8yx3q5" target="_blank" rel="noopener">Impaired Cluster operations in AWS me-central-1 and AWS me-south-1</a> <em>major</em></li>
+      
+      
+    </ul>
+    
+
+    <div class="tags">
+      <span class="tag">Database</span>
+      <span class="tag since">since 18:46Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
+           data-level="degraded"
            data-tags="Email"
            data-issue="1">
     <div class="service-head">
@@ -247,14 +284,14 @@
       </span>
     </div>
 
-    <p class="headline">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines (+4 more)</p>
+    <p class="headline">SMS Delivery Delays from Twilio Alphanumeric Sender Type to MTS Russia (+4 more)</p>
 
     
     <ul class="incidents">
       
-        <li><a href="https://stspg.io/tbsjgc4grpsw" target="_blank" rel="noopener">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</a> <em>minor</em></li>
-      
         <li><a href="https://stspg.io/xzzcxt21qznq" target="_blank" rel="noopener">SMS Delivery Delays from Twilio Alphanumeric Sender Type to MTS Russia</a> <em>minor</em></li>
+      
+        <li><a href="https://stspg.io/tbsjgc4grpsw" target="_blank" rel="noopener">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</a> <em>minor</em></li>
       
         <li><a href="https://stspg.io/8gnhykvbr6sg" target="_blank" rel="noopener">SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to MTN Yemen</a> <em>minor</em></li>
       
@@ -284,14 +321,14 @@
       </span>
     </div>
 
-    <p class="headline">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines (+4 more)</p>
+    <p class="headline">SMS Delivery Delays from Twilio Alphanumeric Sender Type to MTS Russia (+4 more)</p>
 
     
     <ul class="incidents">
       
-        <li><a href="https://stspg.io/tbsjgc4grpsw" target="_blank" rel="noopener">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</a> <em>minor</em></li>
-      
         <li><a href="https://stspg.io/xzzcxt21qznq" target="_blank" rel="noopener">SMS Delivery Delays from Twilio Alphanumeric Sender Type to MTS Russia</a> <em>minor</em></li>
+      
+        <li><a href="https://stspg.io/tbsjgc4grpsw" target="_blank" rel="noopener">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</a> <em>minor</em></li>
       
         <li><a href="https://stspg.io/8gnhykvbr6sg" target="_blank" rel="noopener">SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to MTN Yemen</a> <em>minor</em></li>
       
@@ -358,7 +395,7 @@
       </span>
     </div>
 
-    <p class="headline">Upcoming change to geolocation metro code values (+4 more)</p>
+    <p class="headline">Upcoming change to geolocation metro code values (+3 more)</p>
 
     
     <ul class="incidents">
@@ -369,7 +406,7 @@
       
         <li><a href="https://sta.ac/u/cdSFIDlB" target="_blank" rel="noopener">[Action Required] Compute services: Shielding migration from Milan (MXP) to Milan (BGY)</a> <em>Informational</em></li>
       
-      <li class="more">+2 more</li>
+      <li class="more">+1 more</li>
     </ul>
     
 
@@ -856,39 +893,6 @@
 
     <div class="tags">
       <span class="tag">MSFT</span><span class="tag">SaaS</span>
-      <span class="tag since">since 21:43Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
-           data-level="operational"
-           data-tags="Database"
-           data-issue="0">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">M</span>
-      <div class="service-id">
-        <h2>MongoDB Atlas</h2>
-        <a class="service-url" href="https://status.mongodb.com" target="_blank" rel="noopener">status.mongodb.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #0ca30c">
-        <span class="badge-icon" aria-hidden="true">●</span>Operational
-      </span>
-    </div>
-
-    <p class="headline">Impaired Cluster operations in AWS me-central-1 and AWS me-south-1</p>
-
-    
-    <ul class="incidents">
-      
-        <li><a href="https://stspg.io/jwd31x8yx3q5" target="_blank" rel="noopener">Impaired Cluster operations in AWS me-central-1 and AWS me-south-1</a> <em>major</em></li>
-      
-      
-    </ul>
-    
-
-    <div class="tags">
-      <span class="tag">Database</span>
       <span class="tag since">since 21:43Z</span>
     </div>
   </article>
