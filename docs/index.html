@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OutageWatch &middot; 2 issues</title>
+  <title>OutageWatch &middot; 4 issues</title>
   <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
@@ -34,19 +34,19 @@
 <!-- ===== Summary bar: the single most important element on the page ===== -->
 <section class="summary alarm">
   <div class="summary-count">
-    <strong>2</strong>
+    <strong>4</strong>
     <span>issues</span>
   </div>
   <div class="summary-body">
     
       
-      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, Amazon Web Services</p>
-      <p><span class="dot" style="background:#6b7280"></span><b>Maintenance:</b> Fastly, SendGrid, Twilio, Zoom</p>
+      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, Amazon Web Services, SendGrid, Twilio</p>
+      <p><span class="dot" style="background:#6b7280"></span><b>Maintenance:</b> Fastly, Zoom</p>
       
     
   </div>
   <div class="summary-meta">
-    <span id="checked" data-ts="2026-12-03T05:35:08+00:00">last checked 2026-12-03T05:35:08+00:00</span>
+    <span id="checked" data-ts="2026-12-03T07:51:07+00:00">last checked 2026-12-03T07:51:07+00:00</span>
     <span>33 monitored</span>
   </div>
 </section>
@@ -168,6 +168,80 @@
   </article>
   
   <article class="card service"
+           data-level="degraded"
+           data-tags="Email"
+           data-issue="1">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">S</span>
+      <div class="service-id">
+        <h2>SendGrid</h2>
+        <a class="service-url" href="https://status.sendgrid.com" target="_blank" rel="noopener">status.sendgrid.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #fab219">
+        <span class="badge-icon" aria-hidden="true">▲</span>Degraded Performance
+      </span>
+    </div>
+
+    <p class="headline">SMS Delivery Delays from Twilio to Tigo Guatemala (+4 more)</p>
+
+    
+    <ul class="incidents">
+      
+        <li><a href="https://stspg.io/5w95ylfjfpys" target="_blank" rel="noopener">SMS Delivery Delays from Twilio to Tigo Guatemala</a> <em>minor</em></li>
+      
+        <li><a href="https://stspg.io/tbsjgc4grpsw" target="_blank" rel="noopener">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</a> <em>minor</em></li>
+      
+        <li><a href="https://stspg.io/mk7xr8wvfwgz" target="_blank" rel="noopener">Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt</a> <em>minor</em></li>
+      
+      <li class="more">+2 more</li>
+    </ul>
+    
+
+    <div class="tags">
+      <span class="tag">Email</span>
+      <span class="tag since">since 07:51Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
+           data-level="degraded"
+           data-tags="Comms"
+           data-issue="1">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">T</span>
+      <div class="service-id">
+        <h2>Twilio</h2>
+        <a class="service-url" href="https://status.twilio.com" target="_blank" rel="noopener">status.twilio.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #fab219">
+        <span class="badge-icon" aria-hidden="true">▲</span>Degraded Performance
+      </span>
+    </div>
+
+    <p class="headline">SMS Delivery Delays from Twilio to Tigo Guatemala (+4 more)</p>
+
+    
+    <ul class="incidents">
+      
+        <li><a href="https://stspg.io/5w95ylfjfpys" target="_blank" rel="noopener">SMS Delivery Delays from Twilio to Tigo Guatemala</a> <em>minor</em></li>
+      
+        <li><a href="https://stspg.io/tbsjgc4grpsw" target="_blank" rel="noopener">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</a> <em>minor</em></li>
+      
+        <li><a href="https://stspg.io/mk7xr8wvfwgz" target="_blank" rel="noopener">Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt</a> <em>minor</em></li>
+      
+      <li class="more">+2 more</li>
+    </ul>
+    
+
+    <div class="tags">
+      <span class="tag">Comms</span>
+      <span class="tag since">since 07:51Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
            data-level="maintenance"
            data-tags="Network,CDN"
            data-issue="0">
@@ -201,80 +275,6 @@
     <div class="tags">
       <span class="tag">Network</span><span class="tag">CDN</span>
       <span class="tag since">since 09:37Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
-           data-level="maintenance"
-           data-tags="Email"
-           data-issue="0">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">S</span>
-      <div class="service-id">
-        <h2>SendGrid</h2>
-        <a class="service-url" href="https://status.sendgrid.com" target="_blank" rel="noopener">status.sendgrid.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #6b7280">
-        <span class="badge-icon" aria-hidden="true">■</span>Maintenance
-      </span>
-    </div>
-
-    <p class="headline">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines (+3 more)</p>
-
-    
-    <ul class="incidents">
-      
-        <li><a href="https://stspg.io/tbsjgc4grpsw" target="_blank" rel="noopener">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</a> <em>minor</em></li>
-      
-        <li><a href="https://stspg.io/mk7xr8wvfwgz" target="_blank" rel="noopener">Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt</a> <em>minor</em></li>
-      
-        <li><a href="https://status.sendgrid.com" target="_blank" rel="noopener">United States MMS Carrier Maintenance - AT&amp;T</a> <em>maintenance</em></li>
-      
-      <li class="more">+1 more</li>
-    </ul>
-    
-
-    <div class="tags">
-      <span class="tag">Email</span>
-      <span class="tag since">since 05:35Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
-           data-level="maintenance"
-           data-tags="Comms"
-           data-issue="0">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">T</span>
-      <div class="service-id">
-        <h2>Twilio</h2>
-        <a class="service-url" href="https://status.twilio.com" target="_blank" rel="noopener">status.twilio.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #6b7280">
-        <span class="badge-icon" aria-hidden="true">■</span>Maintenance
-      </span>
-    </div>
-
-    <p class="headline">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines (+3 more)</p>
-
-    
-    <ul class="incidents">
-      
-        <li><a href="https://stspg.io/tbsjgc4grpsw" target="_blank" rel="noopener">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</a> <em>minor</em></li>
-      
-        <li><a href="https://stspg.io/mk7xr8wvfwgz" target="_blank" rel="noopener">Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt</a> <em>minor</em></li>
-      
-        <li><a href="https://status.twilio.com" target="_blank" rel="noopener">United States MMS Carrier Maintenance - AT&amp;T</a> <em>maintenance</em></li>
-      
-      <li class="more">+1 more</li>
-    </ul>
-    
-
-    <div class="tags">
-      <span class="tag">Comms</span>
-      <span class="tag since">since 05:35Z</span>
     </div>
   </article>
   
