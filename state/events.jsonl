@@ -159,3 +159,6 @@
 {"at": "2026-12-03T07:51:08+00:00", "from_level": "maintenance", "headline": "SMS Delivery Delays from Twilio to Tigo Guatemala (+4 more)", "name": "SendGrid", "slug": "sendgrid", "to_level": "degraded"}
 {"at": "2026-12-03T10:34:02+00:00", "from_level": "degraded", "headline": "SMS Delivery Failures from Twilio to A1 Austria (+4 more)", "name": "Twilio", "slug": "twilio", "to_level": "maintenance"}
 {"at": "2026-12-03T10:34:02+00:00", "from_level": "degraded", "headline": "SMS Delivery Failures from Twilio to A1 Austria (+4 more)", "name": "SendGrid", "slug": "sendgrid", "to_level": "maintenance"}
+{"at": "2026-12-03T15:16:03+00:00", "from_level": "operational", "headline": "Managed Kubernetes Worker Node Connectivity", "name": "DigitalOcean", "slug": "digitalocean", "to_level": "degraded"}
+{"at": "2026-12-03T15:16:03+00:00", "from_level": "maintenance", "headline": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines (+7 more)", "name": "Twilio", "slug": "twilio", "to_level": "degraded"}
+{"at": "2026-12-03T15:16:03+00:00", "from_level": "maintenance", "headline": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines (+7 more)", "name": "SendGrid", "slug": "sendgrid", "to_level": "degraded"}
