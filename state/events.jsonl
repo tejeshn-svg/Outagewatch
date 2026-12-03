@@ -149,3 +149,4 @@
 {"at": "2026-12-02T18:46:49+00:00", "from_level": "operational", "headline": "Stream Processing in Degraded State (+2 more)", "name": "MongoDB Atlas", "slug": "mongodb", "to_level": "degraded"}
 {"at": "2026-12-02T20:50:31+00:00", "from_level": "major_outage", "headline": "Incident with Webhooks and Actions", "name": "GitHub", "slug": "github", "to_level": "operational"}
 {"at": "2026-12-02T20:50:31+00:00", "from_level": "degraded", "headline": "Stream Processing in Degraded State (+1 more)", "name": "MongoDB Atlas", "slug": "mongodb", "to_level": "operational"}
+{"at": "2026-12-03T00:37:28+00:00", "from_level": "degraded", "headline": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China (+2 more)", "name": "Zoom", "slug": "zoom", "to_level": "maintenance"}
