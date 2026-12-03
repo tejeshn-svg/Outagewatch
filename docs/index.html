@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OutageWatch &middot; 5 issues</title>
+  <title>OutageWatch &middot; 6 issues</title>
   <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
@@ -34,19 +34,19 @@
 <!-- ===== Summary bar: the single most important element on the page ===== -->
 <section class="summary alarm">
   <div class="summary-count">
-    <strong>5</strong>
+    <strong>6</strong>
     <span>issues</span>
   </div>
   <div class="summary-body">
     
       
-      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, Amazon Web Services, DigitalOcean, SendGrid, Twilio</p>
+      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, Amazon Web Services, DigitalOcean, MongoDB Atlas, SendGrid, Twilio</p>
       <p><span class="dot" style="background:#6b7280"></span><b>Maintenance:</b> Fastly, Zoom</p>
       
     
   </div>
   <div class="summary-meta">
-    <span id="checked" data-ts="2026-12-03T15:16:03+00:00">last checked 2026-12-03T15:16:03+00:00</span>
+    <span id="checked" data-ts="2026-12-03T17:23:09+00:00">last checked 2026-12-03T17:23:09+00:00</span>
     <span>33 monitored</span>
   </div>
 </section>
@@ -202,6 +202,41 @@
   
   <article class="card service"
            data-level="degraded"
+           data-tags="Database"
+           data-issue="1">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">M</span>
+      <div class="service-id">
+        <h2>MongoDB Atlas</h2>
+        <a class="service-url" href="https://status.mongodb.com" target="_blank" rel="noopener">status.mongodb.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #fab219">
+        <span class="badge-icon" aria-hidden="true">▲</span>Degraded Performance
+      </span>
+    </div>
+
+    <p class="headline">Delays in Atlas Cluster Management Operations (+1 more)</p>
+
+    
+    <ul class="incidents">
+      
+        <li><a href="https://stspg.io/7ph31wqblrh7" target="_blank" rel="noopener">Delays in Atlas Cluster Management Operations</a> <em>minor</em></li>
+      
+        <li><a href="https://stspg.io/jwd31x8yx3q5" target="_blank" rel="noopener">Impaired Cluster operations in AWS me-central-1 and AWS me-south-1</a> <em>major</em></li>
+      
+      
+    </ul>
+    
+
+    <div class="tags">
+      <span class="tag">Database</span>
+      <span class="tag since">since 17:23Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
+           data-level="degraded"
            data-tags="Email"
            data-issue="1">
     <div class="service-head">
@@ -216,18 +251,18 @@
       </span>
     </div>
 
-    <p class="headline">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines (+7 more)</p>
+    <p class="headline">SMS Delivery Delays from Twilio Phone Numbers to Lebara United Kingdom (+9 more)</p>
 
     
     <ul class="incidents">
       
-        <li><a href="https://stspg.io/tbsjgc4grpsw" target="_blank" rel="noopener">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/75v7w67ks461" target="_blank" rel="noopener">SMS Delivery Delays from Twilio Phone Numbers to Lebara United Kingdom</a> <em>minor</em></li>
       
         <li><a href="https://stspg.io/cxc79lxyrz0s" target="_blank" rel="noopener">SMS Delivery Delays from Twilio to Tigo Guatemala</a> <em>minor</em></li>
       
-        <li><a href="https://stspg.io/y4t028zdbpr4" target="_blank" rel="noopener">SMS Delivery Delays from Twilio to Telefonica Colombia</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/zr93qdpxsrng" target="_blank" rel="noopener">Routing Issues with Emergency Calls in the US and Canada</a> <em>minor</em></li>
       
-      <li class="more">+5 more</li>
+      <li class="more">+7 more</li>
     </ul>
     
 
@@ -253,18 +288,18 @@
       </span>
     </div>
 
-    <p class="headline">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines (+7 more)</p>
+    <p class="headline">SMS Delivery Delays from Twilio Phone Numbers to Lebara United Kingdom (+9 more)</p>
 
     
     <ul class="incidents">
       
-        <li><a href="https://stspg.io/tbsjgc4grpsw" target="_blank" rel="noopener">Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/75v7w67ks461" target="_blank" rel="noopener">SMS Delivery Delays from Twilio Phone Numbers to Lebara United Kingdom</a> <em>minor</em></li>
       
         <li><a href="https://stspg.io/cxc79lxyrz0s" target="_blank" rel="noopener">SMS Delivery Delays from Twilio to Tigo Guatemala</a> <em>minor</em></li>
       
-        <li><a href="https://stspg.io/y4t028zdbpr4" target="_blank" rel="noopener">SMS Delivery Delays from Twilio to Telefonica Colombia</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/zr93qdpxsrng" target="_blank" rel="noopener">Routing Issues with Emergency Calls in the US and Canada</a> <em>minor</em></li>
       
-      <li class="more">+5 more</li>
+      <li class="more">+7 more</li>
     </ul>
     
 
@@ -327,12 +362,10 @@
       </span>
     </div>
 
-    <p class="headline">Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region (+1 more)</p>
+    <p class="headline">Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)</p>
 
     
     <ul class="incidents">
-      
-        <li><a href="https://stspg.io/1p78yn3v4n4q" target="_blank" rel="noopener">Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region</a> <em>minor</em></li>
       
         <li><a href="https://status.zoom.us" target="_blank" rel="noopener">Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)</a> <em>maintenance</em></li>
       
@@ -852,39 +885,6 @@
     <div class="tags">
       <span class="tag">MSFT</span><span class="tag">SaaS</span>
       <span class="tag since">since 21:43Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
-           data-level="operational"
-           data-tags="Database"
-           data-issue="0">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">M</span>
-      <div class="service-id">
-        <h2>MongoDB Atlas</h2>
-        <a class="service-url" href="https://status.mongodb.com" target="_blank" rel="noopener">status.mongodb.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #0ca30c">
-        <span class="badge-icon" aria-hidden="true">●</span>Operational
-      </span>
-    </div>
-
-    <p class="headline">Impaired Cluster operations in AWS me-central-1 and AWS me-south-1</p>
-
-    
-    <ul class="incidents">
-      
-        <li><a href="https://stspg.io/jwd31x8yx3q5" target="_blank" rel="noopener">Impaired Cluster operations in AWS me-central-1 and AWS me-south-1</a> <em>major</em></li>
-      
-      
-    </ul>
-    
-
-    <div class="tags">
-      <span class="tag">Database</span>
-      <span class="tag since">since 20:50Z</span>
     </div>
   </article>
   
