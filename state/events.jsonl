@@ -165,3 +165,4 @@
 {"at": "2026-12-03T17:23:10+00:00", "from_level": "operational", "headline": "Delays in Atlas Cluster Management Operations (+1 more)", "name": "MongoDB Atlas", "slug": "mongodb", "to_level": "degraded"}
 {"at": "2026-12-03T19:19:05+00:00", "from_level": "degraded", "headline": "Managed Kubernetes Worker Node Connectivity", "name": "DigitalOcean", "slug": "digitalocean", "to_level": "operational"}
 {"at": "2026-12-03T21:20:44+00:00", "from_level": "degraded", "headline": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1", "name": "MongoDB Atlas", "slug": "mongodb", "to_level": "operational"}
+{"at": "2026-12-04T01:19:26+00:00", "from_level": "operational", "headline": "Incident with Actions", "name": "GitHub", "slug": "github", "to_level": "degraded"}
