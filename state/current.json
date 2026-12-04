@@ -1,7 +1,7 @@
 [
  {
   "changed_at": "2026-12-03T03:13:52+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -13,7 +13,7 @@
  },
  {
   "changed_at": "2026-11-30T21:24:04+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -25,7 +25,7 @@
  },
  {
   "changed_at": "2026-11-13T22:27:53+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -37,7 +37,7 @@
  },
  {
   "changed_at": "2026-11-12T21:43:43+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -49,7 +49,7 @@
  },
  {
   "changed_at": "2026-11-12T21:43:43+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "Multiple services: Region Availability (+1 more)",
   "incidents": "[{\"title\": \"Multiple services: Region Availability\", \"impact\": \"\", \"started\": \"\", \"url\": \"https://health.aws.amazon.com/public/currentevents\"}, {\"title\": \"Multiple services: Region Availability\", \"impact\": \"\", \"started\": \"\", \"url\": \"https://health.aws.amazon.com/public/currentevents\"}]",
   "kind": "aws",
@@ -61,7 +61,7 @@
  },
  {
   "changed_at": "2026-11-12T21:43:43+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "No active events",
   "incidents": "[]",
   "kind": "azure_rss",
@@ -73,7 +73,7 @@
  },
  {
   "changed_at": "2026-11-29T04:56:47+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -85,7 +85,7 @@
  },
  {
   "changed_at": "2026-11-28T09:37:31+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "Changes to Cloudflare Workers are not producing Event Subscription events",
   "incidents": "[{\"title\": \"Changes to Cloudflare Workers are not producing Event Subscription events\", \"impact\": \"minor\", \"started\": \"2026-11-10T01:53:58.905Z\", \"url\": \"https://www.cloudflarestatus.com/incidents/0ocqieaifg7h\"}]",
   "kind": "statuspage",
@@ -97,7 +97,7 @@
  },
  {
   "changed_at": "2026-12-01T23:21:13+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -108,12 +108,12 @@
   "url": "https://datadog.statuspage.io"
  },
  {
-  "changed_at": "2026-12-04T04:37:26+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
-  "headline": "Managed Kubernetes Worker Node Connectivity (+1 more)",
-  "incidents": "[{\"title\": \"Managed Kubernetes Worker Node Connectivity\", \"impact\": \"minor\", \"started\": \"2026-12-03T13:03:34.592Z\", \"url\": \"https://stspg.io/v5c1nmrzf8v3\"}, {\"title\": \"Scheduled maintenance \\u2014 DigitalOcean Functions (Sydney / SYD1)\", \"impact\": \"maintenance\", \"started\": \"2026-12-04T04:30:00.000Z\", \"url\": \"https://status.digitalocean.com\"}]",
+  "changed_at": "2026-12-04T12:45:04+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
+  "headline": "Managed Kubernetes Worker Node Connectivity",
+  "incidents": "[{\"title\": \"Managed Kubernetes Worker Node Connectivity\", \"impact\": \"minor\", \"started\": \"2026-12-03T13:03:34.592Z\", \"url\": \"https://stspg.io/v5c1nmrzf8v3\"}]",
   "kind": "statuspage",
-  "level": "maintenance",
+  "level": "operational",
   "name": "DigitalOcean",
   "slug": "digitalocean",
   "tags": "Cloud",
@@ -121,7 +121,7 @@
  },
  {
   "changed_at": "2026-11-12T21:43:43+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -133,7 +133,7 @@
  },
  {
   "changed_at": "2026-11-20T20:30:37+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -145,7 +145,7 @@
  },
  {
   "changed_at": "2026-11-28T09:37:31+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "Third-Party Vulnerability Disclosure \u2013 php2shell (CVE-2026-109618 & CVE-2026-109619) (+2 more)",
   "incidents": "[{\"title\": \"Third-Party Vulnerability Disclosure \\u2013 php2shell (CVE-2026-109618 & CVE-2026-109619)\", \"impact\": \"Informational\", \"started\": \"2026-10-21T19:26:00\", \"url\": \"https://sta.ac/u/7mfOmz7D\"}, {\"title\": \"[Action Required] Compute services: Shielding migration from Milan (MXP) to Milan (BGY)\", \"impact\": \"Informational\", \"started\": \"2026-10-20T01:18:00\", \"url\": \"https://sta.ac/u/cdSFIDlB\"}, {\"title\": \"Changes to Fastly IP Address Space\", \"impact\": \"ScheduledMaintenance\", \"started\": \"2026-09-14T17:56:00\", \"url\": \"https://sta.ac/u/d45H5J0G\"}]",
   "kind": "fastly",
@@ -157,7 +157,7 @@
  },
  {
   "changed_at": "2026-11-12T21:43:43+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -169,7 +169,7 @@
  },
  {
   "changed_at": "2026-11-12T21:43:43+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "gcp",
@@ -181,7 +181,7 @@
  },
  {
   "changed_at": "2026-12-04T03:11:02+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -193,7 +193,7 @@
  },
  {
   "changed_at": "2026-12-02T07:49:16+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "Operational",
   "incidents": "[]",
   "kind": "status_io",
@@ -205,7 +205,7 @@
  },
  {
   "changed_at": "2026-11-12T21:43:43+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "Responding normally",
   "incidents": "[]",
   "kind": "probe",
@@ -217,7 +217,7 @@
  },
  {
   "changed_at": "2026-11-13T19:14:15+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -229,7 +229,7 @@
  },
  {
   "changed_at": "2026-11-29T06:53:04+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "Service Issue - Block Storage (BR-GRU)",
   "incidents": "[{\"title\": \"Service Issue - Block Storage (BR-GRU)\", \"impact\": \"none\", \"started\": \"2026-10-28T20:17:01.527Z\", \"url\": \"https://stspg.io/kwfn0ylk0rpt\"}]",
   "kind": "statuspage",
@@ -241,7 +241,7 @@
  },
  {
   "changed_at": "2026-11-14T06:07:21+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "No active events",
   "incidents": "[]",
   "kind": "ms_rss",
@@ -253,7 +253,7 @@
  },
  {
   "changed_at": "2026-12-03T21:20:44+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
   "incidents": "[{\"title\": \"Impaired Cluster operations in AWS me-central-1 and AWS me-south-1\", \"impact\": \"major\", \"started\": \"2026-09-03T16:44:43.835Z\", \"url\": \"https://stspg.io/jwd31x8yx3q5\"}]",
   "kind": "statuspage",
@@ -265,7 +265,7 @@
  },
  {
   "changed_at": "2026-11-12T21:43:43+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -277,7 +277,7 @@
  },
  {
   "changed_at": "2026-12-02T12:27:52+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -289,7 +289,7 @@
  },
  {
   "changed_at": "2026-11-12T21:43:43+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -301,7 +301,7 @@
  },
  {
   "changed_at": "2026-12-02T03:25:02+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -313,7 +313,7 @@
  },
  {
   "changed_at": "2026-11-12T21:43:43+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "No active events",
   "incidents": "[]",
   "kind": "ms_rss",
@@ -325,7 +325,7 @@
  },
  {
   "changed_at": "2026-11-16T21:17:04+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -337,9 +337,9 @@
  },
  {
   "changed_at": "2026-12-03T15:16:03+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
-  "headline": "Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore (+5 more)",
-  "incidents": "[{\"title\": \"Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore\", \"impact\": \"minor\", \"started\": \"2026-12-04T00:07:50.901-08:00\", \"url\": \"https://stspg.io/zk748tk2rjhs\"}, {\"title\": \"SMS Delivery Delays from Twilio to Lebara France\", \"impact\": \"minor\", \"started\": \"2026-12-04T02:42:30.485-08:00\", \"url\": \"https://stspg.io/3xfd1mpn58h1\"}, {\"title\": \"SMS Delivery Delays from Twilio to Lebara Germany\", \"impact\": \"minor\", \"started\": \"2026-12-03T10:14:48.737-08:00\", \"url\": \"https://stspg.io/8lzqflgz0vgm\"}, {\"title\": \"SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom\", \"impact\": \"minor\", \"started\": \"2026-12-03T08:55:14.730-08:00\", \"url\": \"https://stspg.io/75v7w67ks461\"}, {\"title\": \"Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt\", \"impact\": \"minor\", \"started\": \"2026-11-30T05:45:49.962-08:00\", \"url\": \"https://stspg.io/mk7xr8wvfwgz\"}, {\"title\": \"United States MMS Carrier Maintenance - AT&T\", \"impact\": \"maintenance\", \"started\": \"2026-12-03T20:00:00.000-08:00\", \"url\": \"https://status.sendgrid.com\"}]",
+  "checked_at": "2026-12-04T12:45:04+00:00",
+  "headline": "Voice Call Post Dial Delay from Twilio Phone Numbers to SingTel Singapore (+4 more)",
+  "incidents": "[{\"title\": \"Voice Call Post Dial Delay from Twilio Phone Numbers to SingTel Singapore\", \"impact\": \"minor\", \"started\": \"2026-12-04T00:07:50.901-08:00\", \"url\": \"https://stspg.io/zk748tk2rjhs\"}, {\"title\": \"SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom\", \"impact\": \"minor\", \"started\": \"2026-12-03T08:55:14.730-08:00\", \"url\": \"https://stspg.io/75v7w67ks461\"}, {\"title\": \"SMS Delivery Delays from Twilio to Lebara Germany\", \"impact\": \"minor\", \"started\": \"2026-12-03T10:14:48.737-08:00\", \"url\": \"https://stspg.io/8lzqflgz0vgm\"}, {\"title\": \"SMS Delivery Delays from Twilio to Lebara France\", \"impact\": \"minor\", \"started\": \"2026-12-04T02:42:30.485-08:00\", \"url\": \"https://stspg.io/3xfd1mpn58h1\"}, {\"title\": \"Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt\", \"impact\": \"minor\", \"started\": \"2026-11-30T05:45:49.962-08:00\", \"url\": \"https://stspg.io/mk7xr8wvfwgz\"}]",
   "kind": "statuspage",
   "level": "degraded",
   "name": "SendGrid",
@@ -349,7 +349,7 @@
  },
  {
   "changed_at": "2026-11-23T19:33:59+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -361,7 +361,7 @@
  },
  {
   "changed_at": "2026-11-19T15:54:29+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
+  "checked_at": "2026-12-04T12:45:04+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -373,9 +373,9 @@
  },
  {
   "changed_at": "2026-12-03T15:16:03+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
-  "headline": "Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore (+5 more)",
-  "incidents": "[{\"title\": \"Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore\", \"impact\": \"minor\", \"started\": \"2026-12-04T00:07:50.901-08:00\", \"url\": \"https://stspg.io/zk748tk2rjhs\"}, {\"title\": \"SMS Delivery Delays from Twilio to Lebara France\", \"impact\": \"minor\", \"started\": \"2026-12-04T02:42:30.485-08:00\", \"url\": \"https://stspg.io/3xfd1mpn58h1\"}, {\"title\": \"SMS Delivery Delays from Twilio to Lebara Germany\", \"impact\": \"minor\", \"started\": \"2026-12-03T10:14:48.737-08:00\", \"url\": \"https://stspg.io/8lzqflgz0vgm\"}, {\"title\": \"SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom\", \"impact\": \"minor\", \"started\": \"2026-12-03T08:55:14.730-08:00\", \"url\": \"https://stspg.io/75v7w67ks461\"}, {\"title\": \"Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt\", \"impact\": \"minor\", \"started\": \"2026-11-30T05:45:49.962-08:00\", \"url\": \"https://stspg.io/mk7xr8wvfwgz\"}, {\"title\": \"United States MMS Carrier Maintenance - AT&T\", \"impact\": \"maintenance\", \"started\": \"2026-12-03T20:00:00.000-08:00\", \"url\": \"https://status.twilio.com\"}]",
+  "checked_at": "2026-12-04T12:45:04+00:00",
+  "headline": "Voice Call Post Dial Delay from Twilio Phone Numbers to SingTel Singapore (+4 more)",
+  "incidents": "[{\"title\": \"Voice Call Post Dial Delay from Twilio Phone Numbers to SingTel Singapore\", \"impact\": \"minor\", \"started\": \"2026-12-04T00:07:50.901-08:00\", \"url\": \"https://stspg.io/zk748tk2rjhs\"}, {\"title\": \"SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom\", \"impact\": \"minor\", \"started\": \"2026-12-03T08:55:14.730-08:00\", \"url\": \"https://stspg.io/75v7w67ks461\"}, {\"title\": \"SMS Delivery Delays from Twilio to Lebara Germany\", \"impact\": \"minor\", \"started\": \"2026-12-03T10:14:48.737-08:00\", \"url\": \"https://stspg.io/8lzqflgz0vgm\"}, {\"title\": \"SMS Delivery Delays from Twilio to Lebara France\", \"impact\": \"minor\", \"started\": \"2026-12-04T02:42:30.485-08:00\", \"url\": \"https://stspg.io/3xfd1mpn58h1\"}, {\"title\": \"Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt\", \"impact\": \"minor\", \"started\": \"2026-11-30T05:45:49.962-08:00\", \"url\": \"https://stspg.io/mk7xr8wvfwgz\"}]",
   "kind": "statuspage",
   "level": "degraded",
   "name": "Twilio",
@@ -385,9 +385,9 @@
  },
  {
   "changed_at": "2026-12-04T10:35:29+00:00",
-  "checked_at": "2026-12-04T11:36:53+00:00",
-  "headline": "Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)",
-  "incidents": "[{\"title\": \"Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)\", \"impact\": \"maintenance\", \"started\": \"2026-11-25T08:00:00.000-08:00\", \"url\": \"https://status.zoom.us\"}]",
+  "checked_at": "2026-12-04T12:45:04+00:00",
+  "headline": "Zoom Phone India Maintenance (Mumbai) : December 04, 2026 (+1 more)",
+  "incidents": "[{\"title\": \"Zoom Phone India Maintenance (Mumbai) : December 04, 2026\", \"impact\": \"maintenance\", \"started\": \"2026-12-04T04:00:00.000-08:00\", \"url\": \"https://status.zoom.us\"}, {\"title\": \"Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)\", \"impact\": \"maintenance\", \"started\": \"2026-11-25T08:00:00.000-08:00\", \"url\": \"https://status.zoom.us\"}]",
   "kind": "statuspage",
   "level": "maintenance",
   "name": "Zoom",
