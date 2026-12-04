@@ -168,3 +168,4 @@
 {"at": "2026-12-04T01:19:26+00:00", "from_level": "operational", "headline": "Incident with Actions", "name": "GitHub", "slug": "github", "to_level": "degraded"}
 {"at": "2026-12-04T03:11:02+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "GitHub", "slug": "github", "to_level": "operational"}
 {"at": "2026-12-04T04:37:26+00:00", "from_level": "operational", "headline": "Managed Kubernetes Worker Node Connectivity (+1 more)", "name": "DigitalOcean", "slug": "digitalocean", "to_level": "maintenance"}
+{"at": "2026-12-04T09:32:24+00:00", "from_level": "maintenance", "headline": "Service Degradation Affecting Zoom Billing and Payments Pages. (+1 more)", "name": "Zoom", "slug": "zoom", "to_level": "degraded"}
