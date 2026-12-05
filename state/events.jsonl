@@ -181,3 +181,4 @@
 {"at": "2026-12-05T14:32:09+00:00", "from_level": "maintenance", "headline": "Status feed returned HTTP 403", "name": "Fastly", "slug": "fastly", "to_level": "unknown"}
 {"at": "2026-12-05T15:20:15+00:00", "from_level": "unknown", "headline": "Third-Party Vulnerability Disclosure \u2013 php2shell (CVE-2026-109618 & CVE-2026-109619) (+2 more)", "name": "Fastly", "slug": "fastly", "to_level": "maintenance"}
 {"at": "2026-12-05T19:40:37+00:00", "from_level": "degraded", "headline": "Intermittent errors starting and resuming Codex Cloud tasks", "name": "OpenAI", "slug": "openai", "to_level": "operational"}
+{"at": "2026-12-05T22:14:13+00:00", "from_level": "operational", "headline": "Elevated errors in ChatGPT conversations (+1 more)", "name": "OpenAI", "slug": "openai", "to_level": "degraded"}
