@@ -178,3 +178,4 @@
 {"at": "2026-12-04T23:57:51+00:00", "from_level": "unknown", "headline": "Third-Party Vulnerability Disclosure \u2013 php2shell (CVE-2026-109618 & CVE-2026-109619) (+2 more)", "name": "Fastly", "slug": "fastly", "to_level": "maintenance"}
 {"at": "2026-12-05T08:43:08+00:00", "from_level": "maintenance", "headline": "Status feed returned HTTP 403", "name": "Fastly", "slug": "fastly", "to_level": "unknown"}
 {"at": "2026-12-05T09:38:46+00:00", "from_level": "unknown", "headline": "Third-Party Vulnerability Disclosure \u2013 php2shell (CVE-2026-109618 & CVE-2026-109619) (+2 more)", "name": "Fastly", "slug": "fastly", "to_level": "maintenance"}
+{"at": "2026-12-05T14:32:09+00:00", "from_level": "maintenance", "headline": "Status feed returned HTTP 403", "name": "Fastly", "slug": "fastly", "to_level": "unknown"}
