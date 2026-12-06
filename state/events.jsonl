@@ -185,3 +185,5 @@
 {"at": "2026-12-06T03:42:13+00:00", "from_level": "degraded", "headline": "Intermittent errors starting and resuming Codex Cloud tasks", "name": "OpenAI", "slug": "openai", "to_level": "operational"}
 {"at": "2026-12-06T07:59:33+00:00", "from_level": "degraded", "headline": "SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France (+1 more)", "name": "Twilio", "slug": "twilio", "to_level": "operational"}
 {"at": "2026-12-06T07:59:33+00:00", "from_level": "degraded", "headline": "SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France (+1 more)", "name": "SendGrid", "slug": "sendgrid", "to_level": "operational"}
+{"at": "2026-12-06T16:03:19+00:00", "from_level": "operational", "headline": "Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt (+1 more)", "name": "Twilio", "slug": "twilio", "to_level": "degraded"}
+{"at": "2026-12-06T16:03:19+00:00", "from_level": "operational", "headline": "Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt (+1 more)", "name": "SendGrid", "slug": "sendgrid", "to_level": "degraded"}
