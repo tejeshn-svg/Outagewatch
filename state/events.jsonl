@@ -189,3 +189,4 @@
 {"at": "2026-12-06T16:03:19+00:00", "from_level": "operational", "headline": "Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt (+1 more)", "name": "SendGrid", "slug": "sendgrid", "to_level": "degraded"}
 {"at": "2026-12-07T08:20:19+00:00", "from_level": "operational", "headline": "Elevated errors for multiple models", "name": "Anthropic", "slug": "anthropic", "to_level": "major_outage"}
 {"at": "2026-12-07T09:50:10+00:00", "from_level": "major_outage", "headline": "All Systems Operational", "name": "Anthropic", "slug": "anthropic", "to_level": "operational"}
+{"at": "2026-12-07T14:40:43+00:00", "from_level": "operational", "headline": "NYC1 Network Maintenance", "name": "DigitalOcean", "slug": "digitalocean", "to_level": "maintenance"}
