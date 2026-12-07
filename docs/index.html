@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OutageWatch &middot; 4 issues</title>
+  <title>OutageWatch &middot; 5 issues</title>
   <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
@@ -34,19 +34,19 @@
 <!-- ===== Summary bar: the single most important element on the page ===== -->
 <section class="summary alarm">
   <div class="summary-count">
-    <strong>4</strong>
+    <strong>5</strong>
     <span>issues</span>
   </div>
   <div class="summary-body">
     
       
-      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, Amazon Web Services, SendGrid, Twilio</p>
+      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, Amazon Web Services, Dropbox, SendGrid, Twilio</p>
       <p><span class="dot" style="background:#6b7280"></span><b>Maintenance:</b> DigitalOcean, Fastly, Zoom</p>
       
     
   </div>
   <div class="summary-meta">
-    <span id="checked" data-ts="2026-12-07T17:46:34+00:00">last checked 2026-12-07T17:46:34+00:00</span>
+    <span id="checked" data-ts="2026-12-07T18:45:02+00:00">last checked 2026-12-07T18:45:02+00:00</span>
     <span>33 monitored</span>
   </div>
 </section>
@@ -113,12 +113,12 @@
       </span>
     </div>
 
-    <p class="headline">Cloudflare Network Interconnect Performance Issues (+1 more)</p>
+    <p class="headline">Degraded R2 download performance in Western North America (+1 more)</p>
 
     
     <ul class="incidents">
       
-        <li><a href="https://www.cloudflarestatus.com/incidents/sx0zydi694sa" target="_blank" rel="noopener">Cloudflare Network Interconnect Performance Issues</a> <em>minor</em></li>
+        <li><a href="https://www.cloudflarestatus.com/incidents/wwzyc199f9ae" target="_blank" rel="noopener">Degraded R2 download performance in Western North America</a> <em>minor</em></li>
       
         <li><a href="https://www.cloudflarestatus.com/incidents/0ocqieaifg7h" target="_blank" rel="noopener">Changes to Cloudflare Workers are not producing Event Subscription events</a> <em>minor</em></li>
       
@@ -169,6 +169,39 @@
   
   <article class="card service"
            data-level="degraded"
+           data-tags="Storage"
+           data-issue="1">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">D</span>
+      <div class="service-id">
+        <h2>Dropbox</h2>
+        <a class="service-url" href="https://status.dropbox.com" target="_blank" rel="noopener">status.dropbox.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #fab219">
+        <span class="badge-icon" aria-hidden="true">▲</span>Degraded Performance
+      </span>
+    </div>
+
+    <p class="headline">Dropbox is not working as expected for some users</p>
+
+    
+    <ul class="incidents">
+      
+        <li><a href="https://stspg.io/h4n93dydh55g" target="_blank" rel="noopener">Dropbox is not working as expected for some users</a> <em>minor</em></li>
+      
+      
+    </ul>
+    
+
+    <div class="tags">
+      <span class="tag">Storage</span>
+      <span class="tag since">since 18:45Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
+           data-level="degraded"
            data-tags="Email"
            data-issue="1">
     <div class="service-head">
@@ -183,7 +216,7 @@
       </span>
     </div>
 
-    <p class="headline">Voice Call Failures from Twilio Phone Numbers to Romania (+3 more)</p>
+    <p class="headline">Voice Call Failures from Twilio Phone Numbers to Romania (+5 more)</p>
 
     
     <ul class="incidents">
@@ -194,7 +227,7 @@
       
         <li><a href="https://stspg.io/mk7xr8wvfwgz" target="_blank" rel="noopener">Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt</a> <em>minor</em></li>
       
-      <li class="more">+1 more</li>
+      <li class="more">+3 more</li>
     </ul>
     
 
@@ -220,7 +253,7 @@
       </span>
     </div>
 
-    <p class="headline">Voice Call Failures from Twilio Phone Numbers to Romania (+3 more)</p>
+    <p class="headline">Voice Call Failures from Twilio Phone Numbers to Romania (+5 more)</p>
 
     
     <ul class="incidents">
@@ -231,7 +264,7 @@
       
         <li><a href="https://stspg.io/mk7xr8wvfwgz" target="_blank" rel="noopener">Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt</a> <em>minor</em></li>
       
-      <li class="more">+1 more</li>
+      <li class="more">+3 more</li>
     </ul>
     
 
@@ -327,12 +360,10 @@
       </span>
     </div>
 
-    <p class="headline">Zoom Phone India Maintenance (Mumbai) : December 04, 2026 (+1 more)</p>
+    <p class="headline">Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)</p>
 
     
     <ul class="incidents">
-      
-        <li><a href="https://status.zoom.us" target="_blank" rel="noopener">Zoom Phone India Maintenance (Mumbai) : December 04, 2026</a> <em>maintenance</em></li>
       
         <li><a href="https://status.zoom.us" target="_blank" rel="noopener">Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)</a> <em>maintenance</em></li>
       
@@ -572,34 +603,6 @@
     <div class="tags">
       <span class="tag">Comms</span>
       <span class="tag since">since 21:43Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
-           data-level="operational"
-           data-tags="Storage"
-           data-issue="0">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">D</span>
-      <div class="service-id">
-        <h2>Dropbox</h2>
-        <a class="service-url" href="https://status.dropbox.com" target="_blank" rel="noopener">status.dropbox.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #0ca30c">
-        <span class="badge-icon" aria-hidden="true">●</span>Operational
-      </span>
-    </div>
-
-    <p class="headline">All Systems Operational</p>
-
-    
-      <p class="noissues">No recent issues</p>
-    
-
-    <div class="tags">
-      <span class="tag">Storage</span>
-      <span class="tag since">since 20:30Z</span>
     </div>
   </article>
   
