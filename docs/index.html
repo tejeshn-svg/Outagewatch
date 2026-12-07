@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OutageWatch &middot; 5 issues</title>
+  <title>OutageWatch &middot; 6 issues</title>
   <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
@@ -34,19 +34,19 @@
 <!-- ===== Summary bar: the single most important element on the page ===== -->
 <section class="summary alarm">
   <div class="summary-count">
-    <strong>5</strong>
+    <strong>6</strong>
     <span>issues</span>
   </div>
   <div class="summary-body">
     
       
-      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, HubSpot, Amazon Web Services, SendGrid, Twilio</p>
+      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, HubSpot, Akamai Linode, Amazon Web Services, SendGrid, Twilio</p>
       <p><span class="dot" style="background:#6b7280"></span><b>Maintenance:</b> Fastly, Zoom</p>
       
     
   </div>
   <div class="summary-meta">
-    <span id="checked" data-ts="2026-12-07T22:25:10+00:00">last checked 2026-12-07T22:25:10+00:00</span>
+    <span id="checked" data-ts="2026-12-07T23:27:32+00:00">last checked 2026-12-07T23:27:32+00:00</span>
     <span>33 monitored</span>
   </div>
 </section>
@@ -165,6 +165,41 @@
   
   <article class="card service"
            data-level="degraded"
+           data-tags="Cloud"
+           data-issue="1">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">A</span>
+      <div class="service-id">
+        <h2>Akamai Linode</h2>
+        <a class="service-url" href="https://status.linode.com" target="_blank" rel="noopener">status.linode.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #fab219">
+        <span class="badge-icon" aria-hidden="true">▲</span>Degraded Performance
+      </span>
+    </div>
+
+    <p class="headline">Connectivity Issue - ORD &amp; IAD: 1 (INVESTIGATING) (+1 more)</p>
+
+    
+    <ul class="incidents">
+      
+        <li><a href="https://stspg.io/wpx33tv3hwdy" target="_blank" rel="noopener">Connectivity Issue - ORD &amp; IAD: 1 (INVESTIGATING)</a> <em>minor</em></li>
+      
+        <li><a href="https://stspg.io/kwfn0ylk0rpt" target="_blank" rel="noopener">Service Issue - Block Storage (BR-GRU)</a> <em>none</em></li>
+      
+      
+    </ul>
+    
+
+    <div class="tags">
+      <span class="tag">Cloud</span>
+      <span class="tag since">since 23:27Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
+           data-level="degraded"
            data-tags="Cloud,AMZN"
            data-issue="1">
     <div class="service-head">
@@ -214,18 +249,18 @@
       </span>
     </div>
 
-    <p class="headline">Voice Call Failures from Twilio Phone Numbers to Romania (+7 more)</p>
+    <p class="headline">SMS Delivery Failures from Twilio to Natcom Haiti (+9 more)</p>
 
     
     <ul class="incidents">
       
-        <li><a href="https://stspg.io/5jy8z2wghdkn" target="_blank" rel="noopener">Voice Call Failures from Twilio Phone Numbers to Romania</a> <em>minor</em></li>
-      
-        <li><a href="https://stspg.io/b0jtf2vjtzkn" target="_blank" rel="noopener">New Requests Submitted via Exclusive Number Order Form Not Appearing in Zendesk Queues</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/002c31kd7x44" target="_blank" rel="noopener">SMS Delivery Failures from Twilio to Natcom Haiti</a> <em>minor</em></li>
       
         <li><a href="https://stspg.io/mk7xr8wvfwgz" target="_blank" rel="noopener">Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt</a> <em>minor</em></li>
       
-      <li class="more">+5 more</li>
+        <li><a href="https://stspg.io/5jy8z2wghdkn" target="_blank" rel="noopener">Voice Call Failures from Twilio Phone Numbers to Romania</a> <em>minor</em></li>
+      
+      <li class="more">+7 more</li>
     </ul>
     
 
@@ -251,18 +286,18 @@
       </span>
     </div>
 
-    <p class="headline">Voice Call Failures from Twilio Phone Numbers to Romania (+7 more)</p>
+    <p class="headline">SMS Delivery Failures from Twilio to Natcom Haiti (+9 more)</p>
 
     
     <ul class="incidents">
       
-        <li><a href="https://stspg.io/5jy8z2wghdkn" target="_blank" rel="noopener">Voice Call Failures from Twilio Phone Numbers to Romania</a> <em>minor</em></li>
-      
-        <li><a href="https://stspg.io/b0jtf2vjtzkn" target="_blank" rel="noopener">New Requests Submitted via Exclusive Number Order Form Not Appearing in Zendesk Queues</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/002c31kd7x44" target="_blank" rel="noopener">SMS Delivery Failures from Twilio to Natcom Haiti</a> <em>minor</em></li>
       
         <li><a href="https://stspg.io/mk7xr8wvfwgz" target="_blank" rel="noopener">Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt</a> <em>minor</em></li>
       
-      <li class="more">+5 more</li>
+        <li><a href="https://stspg.io/5jy8z2wghdkn" target="_blank" rel="noopener">Voice Call Failures from Twilio Phone Numbers to Romania</a> <em>minor</em></li>
+      
+      <li class="more">+7 more</li>
     </ul>
     
 
@@ -365,39 +400,6 @@
     <div class="tags">
       <span class="tag">Security</span>
       <span class="tag since">since 03:13Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
-           data-level="operational"
-           data-tags="Cloud"
-           data-issue="0">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">A</span>
-      <div class="service-id">
-        <h2>Akamai Linode</h2>
-        <a class="service-url" href="https://status.linode.com" target="_blank" rel="noopener">status.linode.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #0ca30c">
-        <span class="badge-icon" aria-hidden="true">●</span>Operational
-      </span>
-    </div>
-
-    <p class="headline">Service Issue - Block Storage (BR-GRU)</p>
-
-    
-    <ul class="incidents">
-      
-        <li><a href="https://stspg.io/kwfn0ylk0rpt" target="_blank" rel="noopener">Service Issue - Block Storage (BR-GRU)</a> <em>none</em></li>
-      
-      
-    </ul>
-    
-
-    <div class="tags">
-      <span class="tag">Cloud</span>
-      <span class="tag since">since 06:53Z</span>
     </div>
   </article>
   
