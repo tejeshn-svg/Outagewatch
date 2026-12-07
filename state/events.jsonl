@@ -191,3 +191,5 @@
 {"at": "2026-12-07T09:50:10+00:00", "from_level": "major_outage", "headline": "All Systems Operational", "name": "Anthropic", "slug": "anthropic", "to_level": "operational"}
 {"at": "2026-12-07T14:40:43+00:00", "from_level": "operational", "headline": "NYC1 Network Maintenance", "name": "DigitalOcean", "slug": "digitalocean", "to_level": "maintenance"}
 {"at": "2026-12-07T18:45:02+00:00", "from_level": "operational", "headline": "Dropbox is not working as expected for some users", "name": "Dropbox", "slug": "dropbox", "to_level": "degraded"}
+{"at": "2026-12-07T21:19:15+00:00", "from_level": "maintenance", "headline": "All Systems Operational", "name": "DigitalOcean", "slug": "digitalocean", "to_level": "operational"}
+{"at": "2026-12-07T21:19:15+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "Dropbox", "slug": "dropbox", "to_level": "operational"}
