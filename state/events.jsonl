@@ -205,3 +205,4 @@
 {"at": "2026-12-08T08:33:13+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "OpenAI", "slug": "openai", "to_level": "operational"}
 {"at": "2026-12-08T09:47:40+00:00", "from_level": "unknown", "headline": "[Action Required] Compute services: Shielding migration from Milan (MXP) to Milan (BGY) (+1 more)", "name": "Fastly", "slug": "fastly", "to_level": "maintenance"}
 {"at": "2026-12-08T16:26:35+00:00", "from_level": "maintenance", "headline": "Could not reach status feed (ReadTimeout)", "name": "Zoom", "slug": "zoom", "to_level": "unknown"}
+{"at": "2026-12-08T17:29:33+00:00", "from_level": "unknown", "headline": "Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)", "name": "Zoom", "slug": "zoom", "to_level": "maintenance"}
