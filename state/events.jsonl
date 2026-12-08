@@ -197,3 +197,4 @@
 {"at": "2026-12-07T23:27:32+00:00", "from_level": "operational", "headline": "Connectivity Issue - ORD & IAD: 1 (INVESTIGATING) (+1 more)", "name": "Akamai Linode", "slug": "linode", "to_level": "degraded"}
 {"at": "2026-12-08T01:51:21+00:00", "from_level": "maintenance", "headline": "Status feed returned HTTP 403", "name": "Fastly", "slug": "fastly", "to_level": "unknown"}
 {"at": "2026-12-08T01:51:21+00:00", "from_level": "degraded", "headline": "Service Issue - Block Storage (BR-GRU)", "name": "Akamai Linode", "slug": "linode", "to_level": "operational"}
+{"at": "2026-12-08T02:50:55+00:00", "from_level": "unknown", "headline": "[Action Required] Compute services: Shielding migration from Milan (MXP) to Milan (BGY) (+1 more)", "name": "Fastly", "slug": "fastly", "to_level": "maintenance"}
