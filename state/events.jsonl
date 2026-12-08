@@ -195,3 +195,5 @@
 {"at": "2026-12-07T21:19:15+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "Dropbox", "slug": "dropbox", "to_level": "operational"}
 {"at": "2026-12-07T22:25:10+00:00", "from_level": "operational", "headline": "HubSpot is experiencing issues", "name": "HubSpot", "slug": "hubspot", "to_level": "partial_outage"}
 {"at": "2026-12-07T23:27:32+00:00", "from_level": "operational", "headline": "Connectivity Issue - ORD & IAD: 1 (INVESTIGATING) (+1 more)", "name": "Akamai Linode", "slug": "linode", "to_level": "degraded"}
+{"at": "2026-12-08T01:51:21+00:00", "from_level": "maintenance", "headline": "Status feed returned HTTP 403", "name": "Fastly", "slug": "fastly", "to_level": "unknown"}
+{"at": "2026-12-08T01:51:21+00:00", "from_level": "degraded", "headline": "Service Issue - Block Storage (BR-GRU)", "name": "Akamai Linode", "slug": "linode", "to_level": "operational"}

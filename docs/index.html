@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OutageWatch &middot; 6 issues</title>
+  <title>OutageWatch &middot; 5 issues</title>
   <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
@@ -34,19 +34,19 @@
 <!-- ===== Summary bar: the single most important element on the page ===== -->
 <section class="summary alarm">
   <div class="summary-count">
-    <strong>6</strong>
+    <strong>5</strong>
     <span>issues</span>
   </div>
   <div class="summary-body">
     
       
-      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, HubSpot, Akamai Linode, Amazon Web Services, SendGrid, Twilio</p>
-      <p><span class="dot" style="background:#6b7280"></span><b>Maintenance:</b> Fastly, Zoom</p>
-      
+      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, HubSpot, Amazon Web Services, SendGrid, Twilio</p>
+      <p><span class="dot" style="background:#6b7280"></span><b>Maintenance:</b> Zoom</p>
+      <p><span class="dot" style="background:#898781"></span><b>Unreachable feed:</b> Fastly</p>
     
   </div>
   <div class="summary-meta">
-    <span id="checked" data-ts="2026-12-08T00:20:19+00:00">last checked 2026-12-08T00:20:19+00:00</span>
+    <span id="checked" data-ts="2026-12-08T01:51:21+00:00">last checked 2026-12-08T01:51:21+00:00</span>
     <span>33 monitored</span>
   </div>
 </section>
@@ -165,41 +165,6 @@
   
   <article class="card service"
            data-level="degraded"
-           data-tags="Cloud"
-           data-issue="1">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">A</span>
-      <div class="service-id">
-        <h2>Akamai Linode</h2>
-        <a class="service-url" href="https://status.linode.com" target="_blank" rel="noopener">status.linode.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #fab219">
-        <span class="badge-icon" aria-hidden="true">▲</span>Degraded Performance
-      </span>
-    </div>
-
-    <p class="headline">Connectivity Issue - ORD &amp; IAD: 1 (INVESTIGATING) (+1 more)</p>
-
-    
-    <ul class="incidents">
-      
-        <li><a href="https://stspg.io/wpx33tv3hwdy" target="_blank" rel="noopener">Connectivity Issue - ORD &amp; IAD: 1 (INVESTIGATING)</a> <em>minor</em></li>
-      
-        <li><a href="https://stspg.io/kwfn0ylk0rpt" target="_blank" rel="noopener">Service Issue - Block Storage (BR-GRU)</a> <em>none</em></li>
-      
-      
-    </ul>
-    
-
-    <div class="tags">
-      <span class="tag">Cloud</span>
-      <span class="tag since">since 23:27Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
-           data-level="degraded"
            data-tags="Cloud,AMZN"
            data-issue="1">
     <div class="service-head">
@@ -249,18 +214,18 @@
       </span>
     </div>
 
-    <p class="headline">Messaging Bulk Event Processing Issues (+6 more)</p>
+    <p class="headline">Bulk Messaging Event Stream Issues (+7 more)</p>
 
     
     <ul class="incidents">
       
-        <li><a href="https://stspg.io/7dl7qprc04zw" target="_blank" rel="noopener">Messaging Bulk Event Processing Issues</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/7dl7qprc04zw" target="_blank" rel="noopener">Bulk Messaging Event Stream Issues</a> <em>minor</em></li>
       
-        <li><a href="https://stspg.io/5jy8z2wghdkn" target="_blank" rel="noopener">Voice Call Failures from Twilio Phone Numbers to Digi.Mobil Romania</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/5jy8z2wghdkn" target="_blank" rel="noopener">Voice Call Failures from Twilio Phone Numbers to Romania</a> <em>minor</em></li>
       
         <li><a href="https://stspg.io/002c31kd7x44" target="_blank" rel="noopener">SMS Delivery Failures from Twilio to Natcom Haiti</a> <em>minor</em></li>
       
-      <li class="more">+4 more</li>
+      <li class="more">+5 more</li>
     </ul>
     
 
@@ -286,18 +251,18 @@
       </span>
     </div>
 
-    <p class="headline">Messaging Bulk Event Processing Issues (+6 more)</p>
+    <p class="headline">Bulk Messaging Event Stream Issues (+7 more)</p>
 
     
     <ul class="incidents">
       
-        <li><a href="https://stspg.io/7dl7qprc04zw" target="_blank" rel="noopener">Messaging Bulk Event Processing Issues</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/7dl7qprc04zw" target="_blank" rel="noopener">Bulk Messaging Event Stream Issues</a> <em>minor</em></li>
       
-        <li><a href="https://stspg.io/5jy8z2wghdkn" target="_blank" rel="noopener">Voice Call Failures from Twilio Phone Numbers to Digi.Mobil Romania</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/5jy8z2wghdkn" target="_blank" rel="noopener">Voice Call Failures from Twilio Phone Numbers to Romania</a> <em>minor</em></li>
       
         <li><a href="https://stspg.io/002c31kd7x44" target="_blank" rel="noopener">SMS Delivery Failures from Twilio to Natcom Haiti</a> <em>minor</em></li>
       
-      <li class="more">+4 more</li>
+      <li class="more">+5 more</li>
     </ul>
     
 
@@ -308,9 +273,9 @@
   </article>
   
   <article class="card service"
-           data-level="maintenance"
+           data-level="unknown"
            data-tags="Network,CDN"
-           data-issue="0">
+           data-issue="1">
     <div class="service-head">
       <span class="avatar" aria-hidden="true">F</span>
       <div class="service-id">
@@ -318,27 +283,20 @@
         <a class="service-url" href="https://www.fastlystatus.com" target="_blank" rel="noopener">www.fastlystatus.com</a>
       </div>
       <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #6b7280">
-        <span class="badge-icon" aria-hidden="true">■</span>Maintenance
+      <span class="badge" style="--c: #898781">
+        <span class="badge-icon" aria-hidden="true">?</span>Unknown
       </span>
     </div>
 
-    <p class="headline">[Action Required] Compute services: Shielding migration from Milan (MXP) to Milan (BGY) (+1 more)</p>
+    <p class="headline">Status feed returned HTTP 403</p>
 
     
-    <ul class="incidents">
-      
-        <li><a href="https://sta.ac/u/cdSFIDlB" target="_blank" rel="noopener">[Action Required] Compute services: Shielding migration from Milan (MXP) to Milan (BGY)</a> <em>Informational</em></li>
-      
-        <li><a href="https://sta.ac/u/d45H5J0G" target="_blank" rel="noopener">Changes to Fastly IP Address Space</a> <em>ScheduledMaintenance</em></li>
-      
-      
-    </ul>
+      <p class="noissues">No recent issues</p>
     
 
     <div class="tags">
       <span class="tag">Network</span><span class="tag">CDN</span>
-      <span class="tag since">since 15:20Z</span>
+      <span class="tag since">since 01:51Z</span>
     </div>
   </article>
   
@@ -400,6 +358,39 @@
     <div class="tags">
       <span class="tag">Security</span>
       <span class="tag since">since 03:13Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
+           data-level="operational"
+           data-tags="Cloud"
+           data-issue="0">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">A</span>
+      <div class="service-id">
+        <h2>Akamai Linode</h2>
+        <a class="service-url" href="https://status.linode.com" target="_blank" rel="noopener">status.linode.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #0ca30c">
+        <span class="badge-icon" aria-hidden="true">●</span>Operational
+      </span>
+    </div>
+
+    <p class="headline">Service Issue - Block Storage (BR-GRU)</p>
+
+    
+    <ul class="incidents">
+      
+        <li><a href="https://stspg.io/kwfn0ylk0rpt" target="_blank" rel="noopener">Service Issue - Block Storage (BR-GRU)</a> <em>none</em></li>
+      
+      
+    </ul>
+    
+
+    <div class="tags">
+      <span class="tag">Cloud</span>
+      <span class="tag since">since 01:51Z</span>
     </div>
   </article>
   
