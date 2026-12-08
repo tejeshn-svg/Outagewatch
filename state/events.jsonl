@@ -206,3 +206,5 @@
 {"at": "2026-12-08T09:47:40+00:00", "from_level": "unknown", "headline": "[Action Required] Compute services: Shielding migration from Milan (MXP) to Milan (BGY) (+1 more)", "name": "Fastly", "slug": "fastly", "to_level": "maintenance"}
 {"at": "2026-12-08T16:26:35+00:00", "from_level": "maintenance", "headline": "Could not reach status feed (ReadTimeout)", "name": "Zoom", "slug": "zoom", "to_level": "unknown"}
 {"at": "2026-12-08T17:29:33+00:00", "from_level": "unknown", "headline": "Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)", "name": "Zoom", "slug": "zoom", "to_level": "maintenance"}
+{"at": "2026-12-08T18:20:19+00:00", "from_level": "maintenance", "headline": "Commit spend email sent in error (+2 more)", "name": "Fastly", "slug": "fastly", "to_level": "degraded"}
+{"at": "2026-12-08T18:20:19+00:00", "from_level": "operational", "headline": "Dropbox is not working as expected for some users", "name": "Dropbox", "slug": "dropbox", "to_level": "degraded"}
