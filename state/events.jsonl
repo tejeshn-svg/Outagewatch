@@ -203,3 +203,4 @@
 {"at": "2026-12-08T07:01:54+00:00", "from_level": "operational", "headline": "Elevated errors with ChatGPT conversations", "name": "OpenAI", "slug": "openai", "to_level": "degraded"}
 {"at": "2026-12-08T08:33:13+00:00", "from_level": "maintenance", "headline": "Status feed returned HTTP 403", "name": "Fastly", "slug": "fastly", "to_level": "unknown"}
 {"at": "2026-12-08T08:33:13+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "OpenAI", "slug": "openai", "to_level": "operational"}
+{"at": "2026-12-08T09:47:40+00:00", "from_level": "unknown", "headline": "[Action Required] Compute services: Shielding migration from Milan (MXP) to Milan (BGY) (+1 more)", "name": "Fastly", "slug": "fastly", "to_level": "maintenance"}
