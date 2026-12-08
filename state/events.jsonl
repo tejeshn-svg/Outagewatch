@@ -211,3 +211,5 @@
 {"at": "2026-12-08T19:28:11+00:00", "from_level": "degraded", "headline": "Status feed returned HTTP 403", "name": "Fastly", "slug": "fastly", "to_level": "unknown"}
 {"at": "2026-12-08T19:28:11+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "Dropbox", "slug": "dropbox", "to_level": "operational"}
 {"at": "2026-12-08T19:28:11+00:00", "from_level": "operational", "headline": "Connectivity Issues", "name": "Squarespace", "slug": "squarespace", "to_level": "partial_outage"}
+{"at": "2026-12-08T20:25:04+00:00", "from_level": "unknown", "headline": "Commit spend email sent in error (+2 more)", "name": "Fastly", "slug": "fastly", "to_level": "maintenance"}
+{"at": "2026-12-08T20:25:04+00:00", "from_level": "partial_outage", "headline": "Connectivity Issues", "name": "Squarespace", "slug": "squarespace", "to_level": "operational"}
