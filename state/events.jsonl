@@ -216,3 +216,4 @@
 {"at": "2026-12-09T00:24:46+00:00", "from_level": "operational", "headline": "Delayed a Subset of Distribution Metrics", "name": "Datadog", "slug": "datadog", "to_level": "degraded"}
 {"at": "2026-12-09T01:51:17+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "Datadog", "slug": "datadog", "to_level": "operational"}
 {"at": "2026-12-09T01:51:17+00:00", "from_level": "operational", "headline": "Some users unable to make purchases in the Claude iOS app", "name": "Anthropic", "slug": "anthropic", "to_level": "degraded"}
+{"at": "2026-12-09T02:57:56+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "Anthropic", "slug": "anthropic", "to_level": "operational"}
