@@ -238,3 +238,4 @@
 {"at": "2026-12-10T18:35:20+00:00", "from_level": "operational", "headline": "File downloads unavailable in Notion MCP", "name": "Notion", "slug": "notion", "to_level": "partial_outage"}
 {"at": "2026-12-10T20:05:17+00:00", "from_level": "maintenance", "headline": "Service Issue - Block Storage (BR-GRU)", "name": "Akamai Linode", "slug": "linode", "to_level": "operational"}
 {"at": "2026-12-10T20:05:17+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "GitHub", "slug": "github", "to_level": "operational"}
+{"at": "2026-12-10T21:21:19+00:00", "from_level": "partial_outage", "headline": "All Systems Operational", "name": "HubSpot", "slug": "hubspot", "to_level": "operational"}
