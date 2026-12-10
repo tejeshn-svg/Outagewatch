@@ -225,3 +225,6 @@
 {"at": "2026-12-10T08:34:46+00:00", "from_level": "degraded", "headline": "Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)", "name": "Zoom", "slug": "zoom", "to_level": "maintenance"}
 {"at": "2026-12-10T10:27:31+00:00", "from_level": "operational", "headline": "AMS3 Network Connectivity", "name": "DigitalOcean", "slug": "digitalocean", "to_level": "degraded"}
 {"at": "2026-12-10T10:27:31+00:00", "from_level": "operational", "headline": "Elevated errors with ChatGPT web and Codex Web", "name": "OpenAI", "slug": "openai", "to_level": "degraded"}
+{"at": "2026-12-10T12:04:45+00:00", "from_level": "degraded", "headline": "AMS3 Network Connectivity", "name": "DigitalOcean", "slug": "digitalocean", "to_level": "operational"}
+{"at": "2026-12-10T12:04:45+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "OpenAI", "slug": "openai", "to_level": "operational"}
+{"at": "2026-12-10T12:04:45+00:00", "from_level": "maintenance", "headline": "Service Degradation Affecting Google Drive File sharing in Zoom Client (+1 more)", "name": "Zoom", "slug": "zoom", "to_level": "degraded"}
