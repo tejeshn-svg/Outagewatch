@@ -233,3 +233,6 @@
 {"at": "2026-12-10T15:33:24+00:00", "from_level": "degraded", "headline": "AMS3 Network Connectivity", "name": "DigitalOcean", "slug": "digitalocean", "to_level": "operational"}
 {"at": "2026-12-10T15:33:24+00:00", "from_level": "operational", "headline": "Service Issue - Block Storage (BR-GRU) (+1 more)", "name": "Akamai Linode", "slug": "linode", "to_level": "maintenance"}
 {"at": "2026-12-10T15:33:24+00:00", "from_level": "degraded", "headline": "Zoom Chat Backend Update : November 25, 2026 (No Operational Impact)", "name": "Zoom", "slug": "zoom", "to_level": "maintenance"}
+{"at": "2026-12-10T18:35:20+00:00", "from_level": "degraded", "headline": "Upcoming change to post-quantum key exchange default for origin connections (+3 more)", "name": "Fastly", "slug": "fastly", "to_level": "maintenance"}
+{"at": "2026-12-10T18:35:20+00:00", "from_level": "operational", "headline": "Incident with Copilot", "name": "GitHub", "slug": "github", "to_level": "degraded"}
+{"at": "2026-12-10T18:35:20+00:00", "from_level": "operational", "headline": "File downloads unavailable in Notion MCP", "name": "Notion", "slug": "notion", "to_level": "partial_outage"}
