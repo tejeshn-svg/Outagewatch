@@ -228,3 +228,4 @@
 {"at": "2026-12-10T12:04:45+00:00", "from_level": "degraded", "headline": "AMS3 Network Connectivity", "name": "DigitalOcean", "slug": "digitalocean", "to_level": "operational"}
 {"at": "2026-12-10T12:04:45+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "OpenAI", "slug": "openai", "to_level": "operational"}
 {"at": "2026-12-10T12:04:45+00:00", "from_level": "maintenance", "headline": "Service Degradation Affecting Google Drive File sharing in Zoom Client (+1 more)", "name": "Zoom", "slug": "zoom", "to_level": "degraded"}
+{"at": "2026-12-10T13:51:52+00:00", "from_level": "operational", "headline": "AMS3 Network Connectivity", "name": "DigitalOcean", "slug": "digitalocean", "to_level": "degraded"}

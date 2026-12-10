@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OutageWatch &middot; 6 issues</title>
+  <title>OutageWatch &middot; 7 issues</title>
   <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
@@ -34,19 +34,19 @@
 <!-- ===== Summary bar: the single most important element on the page ===== -->
 <section class="summary alarm">
   <div class="summary-count">
-    <strong>6</strong>
+    <strong>7</strong>
     <span>issues</span>
   </div>
   <div class="summary-body">
     
       
-      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, HubSpot, Amazon Web Services, SendGrid, Twilio, Zoom</p>
+      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, HubSpot, Amazon Web Services, DigitalOcean, SendGrid, Twilio, Zoom</p>
       <p><span class="dot" style="background:#6b7280"></span><b>Maintenance:</b> Fastly</p>
       
     
   </div>
   <div class="summary-meta">
-    <span id="checked" data-ts="2026-12-10T12:04:44+00:00">last checked 2026-12-10T12:04:44+00:00</span>
+    <span id="checked" data-ts="2026-12-10T13:51:52+00:00">last checked 2026-12-10T13:51:52+00:00</span>
     <span>33 monitored</span>
   </div>
 </section>
@@ -202,6 +202,39 @@
   
   <article class="card service"
            data-level="degraded"
+           data-tags="Cloud"
+           data-issue="1">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">D</span>
+      <div class="service-id">
+        <h2>DigitalOcean</h2>
+        <a class="service-url" href="https://status.digitalocean.com" target="_blank" rel="noopener">status.digitalocean.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #fab219">
+        <span class="badge-icon" aria-hidden="true">▲</span>Degraded Performance
+      </span>
+    </div>
+
+    <p class="headline">AMS3 Network Connectivity</p>
+
+    
+    <ul class="incidents">
+      
+        <li><a href="https://stspg.io/yzqznjf8kv5b" target="_blank" rel="noopener">AMS3 Network Connectivity</a> <em>minor</em></li>
+      
+      
+    </ul>
+    
+
+    <div class="tags">
+      <span class="tag">Cloud</span>
+      <span class="tag since">since 13:51Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
+           data-level="degraded"
            data-tags="Email"
            data-issue="1">
     <div class="service-head">
@@ -216,18 +249,18 @@
       </span>
     </div>
 
-    <p class="headline">SMS Delivery Delays from Twilio to Vodafone Ghana (+5 more)</p>
+    <p class="headline">Voice Call Failures from a Subset of Twilio Phone Numbers to Chile (+3 more)</p>
 
     
     <ul class="incidents">
       
+        <li><a href="https://stspg.io/hzrdvb2pltwy" target="_blank" rel="noopener">Voice Call Failures from a Subset of Twilio Phone Numbers to Chile</a> <em>minor</em></li>
+      
+        <li><a href="https://stspg.io/8dgjml24j9zj" target="_blank" rel="noopener">SMS Delivery Delays from Twilio to Tigo Paraguay</a> <em>minor</em></li>
+      
         <li><a href="https://stspg.io/nfslph22y1b4" target="_blank" rel="noopener">SMS Delivery Delays from Twilio to Vodafone Ghana</a> <em>minor</em></li>
       
-        <li><a href="https://stspg.io/lt3cqspz53w4" target="_blank" rel="noopener">SMS Delivery Receipt Delays from Twilio to Lycamobile United Kingdom</a> <em>minor</em></li>
-      
-        <li><a href="https://stspg.io/2z6mq6d5s8g5" target="_blank" rel="noopener">SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender Type to UCom Armenia</a> <em>minor</em></li>
-      
-      <li class="more">+3 more</li>
+      <li class="more">+1 more</li>
     </ul>
     
 
@@ -253,18 +286,18 @@
       </span>
     </div>
 
-    <p class="headline">SMS Delivery Delays from Twilio to Vodafone Ghana (+5 more)</p>
+    <p class="headline">Voice Call Failures from a Subset of Twilio Phone Numbers to Chile (+3 more)</p>
 
     
     <ul class="incidents">
       
+        <li><a href="https://stspg.io/hzrdvb2pltwy" target="_blank" rel="noopener">Voice Call Failures from a Subset of Twilio Phone Numbers to Chile</a> <em>minor</em></li>
+      
+        <li><a href="https://stspg.io/8dgjml24j9zj" target="_blank" rel="noopener">SMS Delivery Delays from Twilio to Tigo Paraguay</a> <em>minor</em></li>
+      
         <li><a href="https://stspg.io/nfslph22y1b4" target="_blank" rel="noopener">SMS Delivery Delays from Twilio to Vodafone Ghana</a> <em>minor</em></li>
       
-        <li><a href="https://stspg.io/lt3cqspz53w4" target="_blank" rel="noopener">SMS Delivery Receipt Delays from Twilio to Lycamobile United Kingdom</a> <em>minor</em></li>
-      
-        <li><a href="https://stspg.io/2z6mq6d5s8g5" target="_blank" rel="noopener">SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender Type to UCom Armenia</a> <em>minor</em></li>
-      
-      <li class="more">+3 more</li>
+      <li class="more">+1 more</li>
     </ul>
     
 
@@ -549,39 +582,6 @@
     <div class="tags">
       <span class="tag">Monitoring</span>
       <span class="tag since">since 01:51Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
-           data-level="operational"
-           data-tags="Cloud"
-           data-issue="0">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">D</span>
-      <div class="service-id">
-        <h2>DigitalOcean</h2>
-        <a class="service-url" href="https://status.digitalocean.com" target="_blank" rel="noopener">status.digitalocean.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #0ca30c">
-        <span class="badge-icon" aria-hidden="true">●</span>Operational
-      </span>
-    </div>
-
-    <p class="headline">AMS3 Network Connectivity</p>
-
-    
-    <ul class="incidents">
-      
-        <li><a href="https://stspg.io/yzqznjf8kv5b" target="_blank" rel="noopener">AMS3 Network Connectivity</a> <em>minor</em></li>
-      
-      
-    </ul>
-    
-
-    <div class="tags">
-      <span class="tag">Cloud</span>
-      <span class="tag since">since 12:04Z</span>
     </div>
   </article>
   
