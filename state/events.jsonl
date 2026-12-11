@@ -239,3 +239,4 @@
 {"at": "2026-12-10T20:05:17+00:00", "from_level": "maintenance", "headline": "Service Issue - Block Storage (BR-GRU)", "name": "Akamai Linode", "slug": "linode", "to_level": "operational"}
 {"at": "2026-12-10T20:05:17+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "GitHub", "slug": "github", "to_level": "operational"}
 {"at": "2026-12-10T21:21:19+00:00", "from_level": "partial_outage", "headline": "All Systems Operational", "name": "HubSpot", "slug": "hubspot", "to_level": "operational"}
+{"at": "2026-12-11T01:07:07+00:00", "from_level": "operational", "headline": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode", "name": "Anthropic", "slug": "anthropic", "to_level": "partial_outage"}
