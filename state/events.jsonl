@@ -241,3 +241,4 @@
 {"at": "2026-12-10T21:21:19+00:00", "from_level": "partial_outage", "headline": "All Systems Operational", "name": "HubSpot", "slug": "hubspot", "to_level": "operational"}
 {"at": "2026-12-11T01:07:07+00:00", "from_level": "operational", "headline": "Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode", "name": "Anthropic", "slug": "anthropic", "to_level": "partial_outage"}
 {"at": "2026-12-11T02:55:11+00:00", "from_level": "partial_outage", "headline": "All Systems Operational", "name": "Anthropic", "slug": "anthropic", "to_level": "operational"}
+{"at": "2026-12-11T04:30:29+00:00", "from_level": "partial_outage", "headline": "All Systems Operational", "name": "Notion", "slug": "notion", "to_level": "operational"}
