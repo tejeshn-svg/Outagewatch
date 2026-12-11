@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OutageWatch &middot; 6 issues</title>
+  <title>OutageWatch &middot; 5 issues</title>
   <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
@@ -34,19 +34,19 @@
 <!-- ===== Summary bar: the single most important element on the page ===== -->
 <section class="summary alarm">
   <div class="summary-count">
-    <strong>6</strong>
+    <strong>5</strong>
     <span>issues</span>
   </div>
   <div class="summary-body">
     
       
-      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Anthropic, Cloudflare, Notion, Amazon Web Services, SendGrid, Twilio</p>
+      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, Notion, Amazon Web Services, SendGrid, Twilio</p>
       <p><span class="dot" style="background:#6b7280"></span><b>Maintenance:</b> Fastly, Zoom</p>
       
     
   </div>
   <div class="summary-meta">
-    <span id="checked" data-ts="2026-12-11T01:07:07+00:00">last checked 2026-12-11T01:07:07+00:00</span>
+    <span id="checked" data-ts="2026-12-11T02:55:11+00:00">last checked 2026-12-11T02:55:11+00:00</span>
     <span>33 monitored</span>
   </div>
 </section>
@@ -96,39 +96,6 @@
 
 <!-- ===== Service list ===== -->
 <section class="grid" id="grid">
-  
-  <article class="card service"
-           data-level="partial_outage"
-           data-tags="AI"
-           data-issue="1">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">A</span>
-      <div class="service-id">
-        <h2>Anthropic</h2>
-        <a class="service-url" href="https://status.anthropic.com" target="_blank" rel="noopener">status.anthropic.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #ec835a">
-        <span class="badge-icon" aria-hidden="true">◆</span>Partial Outage
-      </span>
-    </div>
-
-    <p class="headline">Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode</p>
-
-    
-    <ul class="incidents">
-      
-        <li><a href="https://stspg.io/pdz23zjf7lbg" target="_blank" rel="noopener">Elevated errors for Claude Fable 5.2, Claude Mythos 5.2 and Claude Opus 5.5 fast mode</a> <em>major</em></li>
-      
-      
-    </ul>
-    
-
-    <div class="tags">
-      <span class="tag">AI</span>
-      <span class="tag since">since 01:07Z</span>
-    </div>
-  </article>
   
   <article class="card service"
            data-level="partial_outage"
@@ -247,18 +214,18 @@
       </span>
     </div>
 
-    <p class="headline">Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt (+3 more)</p>
+    <p class="headline">SMS Delivery Delays from a Subset of Twilio Short Codes and Toll-Free Numbers to Rogers Canada (+4 more)</p>
 
     
     <ul class="incidents">
+      
+        <li><a href="https://stspg.io/wk5fxtbx7503" target="_blank" rel="noopener">SMS Delivery Delays from a Subset of Twilio Short Codes and Toll-Free Numbers to Rogers Canada</a> <em>minor</em></li>
       
         <li><a href="https://stspg.io/mk7xr8wvfwgz" target="_blank" rel="noopener">Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt</a> <em>minor</em></li>
       
         <li><a href="https://stspg.io/hzrdvb2pltwy" target="_blank" rel="noopener">Voice Call Failures from a Subset of Twilio Phone Numbers to Chile</a> <em>minor</em></li>
       
-        <li><a href="https://status.sendgrid.com" target="_blank" rel="noopener">United Kingdom Account Security Carrier Partner Maintenance - Vodafone</a> <em>maintenance</em></li>
-      
-      <li class="more">+1 more</li>
+      <li class="more">+2 more</li>
     </ul>
     
 
@@ -284,18 +251,18 @@
       </span>
     </div>
 
-    <p class="headline">Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt (+3 more)</p>
+    <p class="headline">SMS Delivery Delays from a Subset of Twilio Short Codes and Toll-Free Numbers to Rogers Canada (+4 more)</p>
 
     
     <ul class="incidents">
+      
+        <li><a href="https://stspg.io/wk5fxtbx7503" target="_blank" rel="noopener">SMS Delivery Delays from a Subset of Twilio Short Codes and Toll-Free Numbers to Rogers Canada</a> <em>minor</em></li>
       
         <li><a href="https://stspg.io/mk7xr8wvfwgz" target="_blank" rel="noopener">Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt</a> <em>minor</em></li>
       
         <li><a href="https://stspg.io/hzrdvb2pltwy" target="_blank" rel="noopener">Voice Call Failures from a Subset of Twilio Phone Numbers to Chile</a> <em>minor</em></li>
       
-        <li><a href="https://status.twilio.com" target="_blank" rel="noopener">United Kingdom Account Security Carrier Partner Maintenance - Vodafone</a> <em>maintenance</em></li>
-      
-      <li class="more">+1 more</li>
+      <li class="more">+2 more</li>
     </ul>
     
 
@@ -433,6 +400,34 @@
     <div class="tags">
       <span class="tag">Cloud</span>
       <span class="tag since">since 20:05Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
+           data-level="operational"
+           data-tags="AI"
+           data-issue="0">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">A</span>
+      <div class="service-id">
+        <h2>Anthropic</h2>
+        <a class="service-url" href="https://status.anthropic.com" target="_blank" rel="noopener">status.anthropic.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #0ca30c">
+        <span class="badge-icon" aria-hidden="true">●</span>Operational
+      </span>
+    </div>
+
+    <p class="headline">All Systems Operational</p>
+
+    
+      <p class="noissues">No recent issues</p>
+    
+
+    <div class="tags">
+      <span class="tag">AI</span>
+      <span class="tag since">since 02:55Z</span>
     </div>
   </article>
   
