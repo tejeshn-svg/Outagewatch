@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OutageWatch &middot; 6 issues</title>
+  <title>OutageWatch &middot; 5 issues</title>
   <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
@@ -34,19 +34,19 @@
 <!-- ===== Summary bar: the single most important element on the page ===== -->
 <section class="summary alarm">
   <div class="summary-count">
-    <strong>6</strong>
+    <strong>5</strong>
     <span>issues</span>
   </div>
   <div class="summary-body">
     
       
-      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, Amazon Web Services, MongoDB Atlas, OpenAI, SendGrid, Twilio</p>
-      <p><span class="dot" style="background:#6b7280"></span><b>Maintenance:</b> Zoom</p>
+      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, Amazon Web Services, Notion, SendGrid, Twilio</p>
+      <p><span class="dot" style="background:#6b7280"></span><b>Maintenance:</b> Fastly, Zoom</p>
       
     
   </div>
   <div class="summary-meta">
-    <span id="checked" data-ts="2026-12-14T04:50:35+00:00">last checked 2026-12-14T04:50:35+00:00</span>
+    <span id="checked" data-ts="2026-12-14T21:56:18+00:00">last checked 2026-12-14T21:56:18+00:00</span>
     <span>33 monitored</span>
   </div>
 </section>
@@ -113,14 +113,18 @@
       </span>
     </div>
 
-    <p class="headline">Changes to Cloudflare Workers are not producing Event Subscription events</p>
+    <p class="headline">Changes to Cloudflare Workers are not producing Event Subscription events (+7 more)</p>
 
     
     <ul class="incidents">
       
         <li><a href="https://www.cloudflarestatus.com/incidents/0ocqieaifg7h" target="_blank" rel="noopener">Changes to Cloudflare Workers are not producing Event Subscription events</a> <em>minor</em></li>
       
+        <li><a href="https://www.cloudflarestatus.com" target="_blank" rel="noopener">IAD (Ashburn) on 2026-12-03</a> <em>maintenance</em></li>
       
+        <li><a href="https://www.cloudflarestatus.com" target="_blank" rel="noopener">BKK (Bangkok) on 2026-12-14</a> <em>maintenance</em></li>
+      
+      <li class="more">+5 more</li>
     </ul>
     
 
@@ -167,13 +171,13 @@
   
   <article class="card service"
            data-level="degraded"
-           data-tags="Database"
+           data-tags="SaaS"
            data-issue="1">
     <div class="service-head">
-      <span class="avatar" aria-hidden="true">M</span>
+      <span class="avatar" aria-hidden="true">N</span>
       <div class="service-id">
-        <h2>MongoDB Atlas</h2>
-        <a class="service-url" href="https://status.mongodb.com" target="_blank" rel="noopener">status.mongodb.com</a>
+        <h2>Notion</h2>
+        <a class="service-url" href="https://www.notion-status.com" target="_blank" rel="noopener">www.notion-status.com</a>
       </div>
       <!-- icon + text, never colour alone -->
       <span class="badge" style="--c: #fab219">
@@ -181,55 +185,20 @@
       </span>
     </div>
 
-    <p class="headline">MongoDB Atlas: Clusters in Azure may be unavailable (+1 more)</p>
+    <p class="headline">Search errors for some users</p>
 
     
     <ul class="incidents">
       
-        <li><a href="https://stspg.io/0w450jd5ttjm" target="_blank" rel="noopener">MongoDB Atlas: Clusters in Azure may be unavailable</a> <em>minor</em></li>
-      
-        <li><a href="https://stspg.io/jwd31x8yx3q5" target="_blank" rel="noopener">Impaired Cluster operations in AWS me-central-1 and AWS me-south-1</a> <em>major</em></li>
+        <li><a href="https://www.notion-status.com" target="_blank" rel="noopener">Search errors for some users</a> <em>minor</em></li>
       
       
     </ul>
     
 
     <div class="tags">
-      <span class="tag">Database</span>
-      <span class="tag since">since 04:50Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
-           data-level="degraded"
-           data-tags="AI"
-           data-issue="1">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">O</span>
-      <div class="service-id">
-        <h2>OpenAI</h2>
-        <a class="service-url" href="https://status.openai.com" target="_blank" rel="noopener">status.openai.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #fab219">
-        <span class="badge-icon" aria-hidden="true">▲</span>Degraded Performance
-      </span>
-    </div>
-
-    <p class="headline">Elevated error rates in ChatGPT, Codex</p>
-
-    
-    <ul class="incidents">
-      
-        <li><a href="https://status.openai.com" target="_blank" rel="noopener">Elevated error rates in ChatGPT, Codex</a> <em>minor</em></li>
-      
-      
-    </ul>
-    
-
-    <div class="tags">
-      <span class="tag">AI</span>
-      <span class="tag since">since 04:50Z</span>
+      <span class="tag">SaaS</span>
+      <span class="tag since">since 21:56Z</span>
     </div>
   </article>
   
@@ -249,18 +218,18 @@
       </span>
     </div>
 
-    <p class="headline">WhatsApp Business API Outbound Message Failures (+6 more)</p>
+    <p class="headline">MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Small Networks in United States (+9 more)</p>
 
     
     <ul class="incidents">
       
-        <li><a href="https://stspg.io/2kr4md2yn1vs" target="_blank" rel="noopener">WhatsApp Business API Outbound Message Failures</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/h98bx5mqnszz" target="_blank" rel="noopener">MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Small Networks in United States</a> <em>minor</em></li>
       
-        <li><a href="https://stspg.io/yjzvvpy9fjfb" target="_blank" rel="noopener">SMS Delivery Delays from Twilio to Multiple Networks in Netherlands</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/ggt5n7cdcnmz" target="_blank" rel="noopener">Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia</a> <em>minor</em></li>
       
-        <li><a href="https://stspg.io/f04wm0qrtx3n" target="_blank" rel="noopener">Incoming Voice Call Failures for a Subset of Israel Phone Numbers</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/3s1tp7g4vbjc" target="_blank" rel="noopener">SMS Delivery Failures from Twilio to Crnogorski Telekom Montenegro</a> <em>minor</em></li>
       
-      <li class="more">+4 more</li>
+      <li class="more">+7 more</li>
     </ul>
     
 
@@ -286,24 +255,61 @@
       </span>
     </div>
 
-    <p class="headline">WhatsApp Business API Outbound Message Failures (+6 more)</p>
+    <p class="headline">MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Small Networks in United States (+9 more)</p>
 
     
     <ul class="incidents">
       
-        <li><a href="https://stspg.io/2kr4md2yn1vs" target="_blank" rel="noopener">WhatsApp Business API Outbound Message Failures</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/h98bx5mqnszz" target="_blank" rel="noopener">MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Small Networks in United States</a> <em>minor</em></li>
       
-        <li><a href="https://stspg.io/yjzvvpy9fjfb" target="_blank" rel="noopener">SMS Delivery Delays from Twilio to Multiple Networks in Netherlands</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/ggt5n7cdcnmz" target="_blank" rel="noopener">Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia</a> <em>minor</em></li>
       
-        <li><a href="https://stspg.io/f04wm0qrtx3n" target="_blank" rel="noopener">Incoming Voice Call Failures for a Subset of Israel Phone Numbers</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/3s1tp7g4vbjc" target="_blank" rel="noopener">SMS Delivery Failures from Twilio to Crnogorski Telekom Montenegro</a> <em>minor</em></li>
       
-      <li class="more">+4 more</li>
+      <li class="more">+7 more</li>
     </ul>
     
 
     <div class="tags">
       <span class="tag">Comms</span>
       <span class="tag since">since 04:50Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
+           data-level="maintenance"
+           data-tags="Network,CDN"
+           data-issue="0">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">F</span>
+      <div class="service-id">
+        <h2>Fastly</h2>
+        <a class="service-url" href="https://www.fastlystatus.com" target="_blank" rel="noopener">www.fastlystatus.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #6b7280">
+        <span class="badge-icon" aria-hidden="true">■</span>Maintenance
+      </span>
+    </div>
+
+    <p class="headline">Upcoming change to post-quantum key exchange default for origin connections (+3 more)</p>
+
+    
+    <ul class="incidents">
+      
+        <li><a href="https://sta.ac/u/XgOnUTbE" target="_blank" rel="noopener">Upcoming change to post-quantum key exchange default for origin connections</a> <em>Informational</em></li>
+      
+        <li><a href="https://sta.ac/u/9Xgd9VrF" target="_blank" rel="noopener">Commit spend email sent in error</a> <em>Informational</em></li>
+      
+        <li><a href="https://sta.ac/u/cdSFIDlB" target="_blank" rel="noopener">[Action Required] Compute services: Shielding migration from Milan (MXP) to Milan (BGY)</a> <em>Informational</em></li>
+      
+      <li class="more">+1 more</li>
+    </ul>
+    
+
+    <div class="tags">
+      <span class="tag">Network</span><span class="tag">CDN</span>
+      <span class="tag since">since 21:56Z</span>
     </div>
   </article>
   
@@ -323,10 +329,12 @@
       </span>
     </div>
 
-    <p class="headline">Zoom FileServer Release : December, 2026 (No Operational Impact)</p>
+    <p class="headline">Service Degradation Affecting Zoom billing &amp; payments pages. (+1 more)</p>
 
     
     <ul class="incidents">
+      
+        <li><a href="https://stspg.io/zsvtzkmr1575" target="_blank" rel="noopener">Service Degradation Affecting Zoom billing &amp; payments pages.</a> <em>minor</em></li>
       
         <li><a href="https://status.zoom.us" target="_blank" rel="noopener">Zoom FileServer Release : December, 2026 (No Operational Impact)</a> <em>maintenance</em></li>
       
@@ -613,57 +621,15 @@
       </span>
     </div>
 
-    <p class="headline">Dropbox is not working as expected for some users as part of Microsoft365 integration.</p>
+    <p class="headline">All Systems Operational</p>
 
     
-    <ul class="incidents">
-      
-        <li><a href="https://stspg.io/c53gqz3zvbg8" target="_blank" rel="noopener">Dropbox is not working as expected for some users as part of Microsoft365 integration.</a> <em>none</em></li>
-      
-      
-    </ul>
+      <p class="noissues">No recent issues</p>
     
 
     <div class="tags">
       <span class="tag">Storage</span>
       <span class="tag since">since 19:28Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
-           data-level="operational"
-           data-tags="Network,CDN"
-           data-issue="0">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">F</span>
-      <div class="service-id">
-        <h2>Fastly</h2>
-        <a class="service-url" href="https://www.fastlystatus.com" target="_blank" rel="noopener">www.fastlystatus.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #0ca30c">
-        <span class="badge-icon" aria-hidden="true">●</span>Operational
-      </span>
-    </div>
-
-    <p class="headline">Upcoming change to post-quantum key exchange default for origin connections (+2 more)</p>
-
-    
-    <ul class="incidents">
-      
-        <li><a href="https://sta.ac/u/XgOnUTbE" target="_blank" rel="noopener">Upcoming change to post-quantum key exchange default for origin connections</a> <em>Informational</em></li>
-      
-        <li><a href="https://sta.ac/u/9Xgd9VrF" target="_blank" rel="noopener">Commit spend email sent in error</a> <em>Informational</em></li>
-      
-        <li><a href="https://sta.ac/u/cdSFIDlB" target="_blank" rel="noopener">[Action Required] Compute services: Shielding migration from Milan (MXP) to Milan (BGY)</a> <em>Informational</em></li>
-      
-      
-    </ul>
-    
-
-    <div class="tags">
-      <span class="tag">Network</span><span class="tag">CDN</span>
-      <span class="tag since">since 04:50Z</span>
     </div>
   </article>
   
@@ -921,6 +887,39 @@
   
   <article class="card service"
            data-level="operational"
+           data-tags="Database"
+           data-issue="0">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">M</span>
+      <div class="service-id">
+        <h2>MongoDB Atlas</h2>
+        <a class="service-url" href="https://status.mongodb.com" target="_blank" rel="noopener">status.mongodb.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #0ca30c">
+        <span class="badge-icon" aria-hidden="true">●</span>Operational
+      </span>
+    </div>
+
+    <p class="headline">Impaired Cluster operations in AWS me-central-1 and AWS me-south-1</p>
+
+    
+    <ul class="incidents">
+      
+        <li><a href="https://stspg.io/jwd31x8yx3q5" target="_blank" rel="noopener">Impaired Cluster operations in AWS me-central-1 and AWS me-south-1</a> <em>major</em></li>
+      
+      
+    </ul>
+    
+
+    <div class="tags">
+      <span class="tag">Database</span>
+      <span class="tag since">since 21:56Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
+           data-level="operational"
            data-tags="Monitoring"
            data-issue="0">
     <div class="service-head">
@@ -949,34 +948,6 @@
   
   <article class="card service"
            data-level="operational"
-           data-tags="SaaS"
-           data-issue="0">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">N</span>
-      <div class="service-id">
-        <h2>Notion</h2>
-        <a class="service-url" href="https://www.notion-status.com" target="_blank" rel="noopener">www.notion-status.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #0ca30c">
-        <span class="badge-icon" aria-hidden="true">●</span>Operational
-      </span>
-    </div>
-
-    <p class="headline">All Systems Operational</p>
-
-    
-      <p class="noissues">No recent issues</p>
-    
-
-    <div class="tags">
-      <span class="tag">SaaS</span>
-      <span class="tag since">since 04:30Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
-           data-level="operational"
            data-tags="DevTools"
            data-issue="0">
     <div class="service-head">
@@ -1000,6 +971,34 @@
     <div class="tags">
       <span class="tag">DevTools</span>
       <span class="tag since">since 16:16Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
+           data-level="operational"
+           data-tags="AI"
+           data-issue="0">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">O</span>
+      <div class="service-id">
+        <h2>OpenAI</h2>
+        <a class="service-url" href="https://status.openai.com" target="_blank" rel="noopener">status.openai.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #0ca30c">
+        <span class="badge-icon" aria-hidden="true">●</span>Operational
+      </span>
+    </div>
+
+    <p class="headline">All Systems Operational</p>
+
+    
+      <p class="noissues">No recent issues</p>
+    
+
+    <div class="tags">
+      <span class="tag">AI</span>
+      <span class="tag since">since 21:56Z</span>
     </div>
   </article>
   
