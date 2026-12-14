@@ -248,3 +248,8 @@
 {"at": "2026-12-12T02:39:43+00:00", "from_level": "degraded", "headline": "Zoom FileServer Release : December, 2026 (No Operational Impact) (+2 more)", "name": "Zoom", "slug": "zoom", "to_level": "maintenance"}
 {"at": "2026-12-12T21:30:27+00:00", "from_level": "degraded", "headline": "Voice Call Failures from Twilio Phone Numbers to Telenor Bulgaria (+4 more)", "name": "Twilio", "slug": "twilio", "to_level": "maintenance"}
 {"at": "2026-12-12T21:30:27+00:00", "from_level": "degraded", "headline": "Voice Call Failures from Twilio Phone Numbers to Telenor Bulgaria (+4 more)", "name": "SendGrid", "slug": "sendgrid", "to_level": "maintenance"}
+{"at": "2026-12-14T04:50:35+00:00", "from_level": "maintenance", "headline": "Upcoming change to post-quantum key exchange default for origin connections (+2 more)", "name": "Fastly", "slug": "fastly", "to_level": "operational"}
+{"at": "2026-12-14T04:50:35+00:00", "from_level": "operational", "headline": "Elevated error rates in ChatGPT, Codex", "name": "OpenAI", "slug": "openai", "to_level": "degraded"}
+{"at": "2026-12-14T04:50:35+00:00", "from_level": "maintenance", "headline": "WhatsApp Business API Outbound Message Failures (+6 more)", "name": "Twilio", "slug": "twilio", "to_level": "degraded"}
+{"at": "2026-12-14T04:50:35+00:00", "from_level": "maintenance", "headline": "WhatsApp Business API Outbound Message Failures (+6 more)", "name": "SendGrid", "slug": "sendgrid", "to_level": "degraded"}
+{"at": "2026-12-14T04:50:35+00:00", "from_level": "operational", "headline": "MongoDB Atlas: Clusters in Azure may be unavailable (+1 more)", "name": "MongoDB Atlas", "slug": "mongodb", "to_level": "degraded"}

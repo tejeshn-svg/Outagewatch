@@ -1,7 +1,7 @@
 [
  {
   "changed_at": "2026-12-03T03:13:52+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -13,7 +13,7 @@
  },
  {
   "changed_at": "2026-12-11T02:55:11+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -25,7 +25,7 @@
  },
  {
   "changed_at": "2026-11-13T22:27:53+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -37,7 +37,7 @@
  },
  {
   "changed_at": "2026-11-12T21:43:43+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -49,7 +49,7 @@
  },
  {
   "changed_at": "2026-11-12T21:43:43+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "Multiple services: Region Availability (+1 more)",
   "incidents": "[{\"title\": \"Multiple services: Region Availability\", \"impact\": \"\", \"started\": \"\", \"url\": \"https://health.aws.amazon.com/public/currentevents\"}, {\"title\": \"Multiple services: Region Availability\", \"impact\": \"\", \"started\": \"\", \"url\": \"https://health.aws.amazon.com/public/currentevents\"}]",
   "kind": "aws",
@@ -61,7 +61,7 @@
  },
  {
   "changed_at": "2026-11-12T21:43:43+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "No active events",
   "incidents": "[]",
   "kind": "azure_rss",
@@ -73,7 +73,7 @@
  },
  {
   "changed_at": "2026-11-29T04:56:47+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -85,7 +85,7 @@
  },
  {
   "changed_at": "2026-11-28T09:37:31+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "Changes to Cloudflare Workers are not producing Event Subscription events",
   "incidents": "[{\"title\": \"Changes to Cloudflare Workers are not producing Event Subscription events\", \"impact\": \"minor\", \"started\": \"2026-11-10T01:53:58.905Z\", \"url\": \"https://www.cloudflarestatus.com/incidents/0ocqieaifg7h\"}]",
   "kind": "statuspage",
@@ -97,7 +97,7 @@
  },
  {
   "changed_at": "2026-12-09T01:51:17+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -109,7 +109,7 @@
  },
  {
   "changed_at": "2026-12-10T15:33:24+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -121,7 +121,7 @@
  },
  {
   "changed_at": "2026-11-12T21:43:43+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -133,7 +133,7 @@
  },
  {
   "changed_at": "2026-12-08T19:28:11+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "Dropbox is not working as expected for some users as part of Microsoft365 integration.",
   "incidents": "[{\"title\": \"Dropbox is not working as expected for some users as part of Microsoft365 integration.\", \"impact\": \"none\", \"started\": \"2026-12-13T09:17:27.861Z\", \"url\": \"https://stspg.io/c53gqz3zvbg8\"}]",
   "kind": "statuspage",
@@ -144,12 +144,12 @@
   "url": "https://status.dropbox.com"
  },
  {
-  "changed_at": "2026-12-10T18:35:20+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
-  "headline": "Upcoming change to post-quantum key exchange default for origin connections (+3 more)",
-  "incidents": "[{\"title\": \"Upcoming change to post-quantum key exchange default for origin connections\", \"impact\": \"Informational\", \"started\": \"2026-12-08T23:15:00\", \"url\": \"https://sta.ac/u/XgOnUTbE\"}, {\"title\": \"Commit spend email sent in error\", \"impact\": \"Informational\", \"started\": \"2026-12-08T17:56:00\", \"url\": \"https://sta.ac/u/9Xgd9VrF\"}, {\"title\": \"[Action Required] Compute services: Shielding migration from Milan (MXP) to Milan (BGY)\", \"impact\": \"Informational\", \"started\": \"2026-10-20T01:18:00\", \"url\": \"https://sta.ac/u/cdSFIDlB\"}, {\"title\": \"Changes to Fastly IP Address Space\", \"impact\": \"ScheduledMaintenance\", \"started\": \"2026-09-14T17:56:00\", \"url\": \"https://sta.ac/u/d45H5J0G\"}]",
+  "changed_at": "2026-12-14T04:50:35+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
+  "headline": "Upcoming change to post-quantum key exchange default for origin connections (+2 more)",
+  "incidents": "[{\"title\": \"Upcoming change to post-quantum key exchange default for origin connections\", \"impact\": \"Informational\", \"started\": \"2026-12-08T23:15:00\", \"url\": \"https://sta.ac/u/XgOnUTbE\"}, {\"title\": \"Commit spend email sent in error\", \"impact\": \"Informational\", \"started\": \"2026-12-08T17:56:00\", \"url\": \"https://sta.ac/u/9Xgd9VrF\"}, {\"title\": \"[Action Required] Compute services: Shielding migration from Milan (MXP) to Milan (BGY)\", \"impact\": \"Informational\", \"started\": \"2026-10-20T01:18:00\", \"url\": \"https://sta.ac/u/cdSFIDlB\"}]",
   "kind": "fastly",
-  "level": "maintenance",
+  "level": "operational",
   "name": "Fastly",
   "slug": "fastly",
   "tags": "Network,CDN",
@@ -157,7 +157,7 @@
  },
  {
   "changed_at": "2026-11-12T21:43:43+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -169,7 +169,7 @@
  },
  {
   "changed_at": "2026-11-12T21:43:43+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "gcp",
@@ -181,7 +181,7 @@
  },
  {
   "changed_at": "2026-12-10T20:05:17+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -193,7 +193,7 @@
  },
  {
   "changed_at": "2026-12-02T07:49:16+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "Operational",
   "incidents": "[]",
   "kind": "status_io",
@@ -205,7 +205,7 @@
  },
  {
   "changed_at": "2026-11-12T21:43:43+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "Responding normally",
   "incidents": "[]",
   "kind": "probe",
@@ -217,7 +217,7 @@
  },
  {
   "changed_at": "2026-12-10T21:21:19+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -229,7 +229,7 @@
  },
  {
   "changed_at": "2026-12-10T20:05:17+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "Service Issue - Block Storage (BR-GRU)",
   "incidents": "[{\"title\": \"Service Issue - Block Storage (BR-GRU)\", \"impact\": \"none\", \"started\": \"2026-10-28T20:17:01.527Z\", \"url\": \"https://stspg.io/kwfn0ylk0rpt\"}]",
   "kind": "statuspage",
@@ -241,7 +241,7 @@
  },
  {
   "changed_at": "2026-11-14T06:07:21+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "No active events",
   "incidents": "[]",
   "kind": "ms_rss",
@@ -252,12 +252,12 @@
   "url": "https://status.cloud.microsoft/api/feed/mac"
  },
  {
-  "changed_at": "2026-12-03T21:20:44+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
-  "headline": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1",
-  "incidents": "[{\"title\": \"Impaired Cluster operations in AWS me-central-1 and AWS me-south-1\", \"impact\": \"major\", \"started\": \"2026-09-03T16:44:43.835Z\", \"url\": \"https://stspg.io/jwd31x8yx3q5\"}]",
+  "changed_at": "2026-12-14T04:50:35+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
+  "headline": "MongoDB Atlas: Clusters in Azure may be unavailable (+1 more)",
+  "incidents": "[{\"title\": \"MongoDB Atlas: Clusters in Azure may be unavailable\", \"impact\": \"minor\", \"started\": \"2026-12-13T21:45:21.085Z\", \"url\": \"https://stspg.io/0w450jd5ttjm\"}, {\"title\": \"Impaired Cluster operations in AWS me-central-1 and AWS me-south-1\", \"impact\": \"major\", \"started\": \"2026-09-03T16:44:43.835Z\", \"url\": \"https://stspg.io/jwd31x8yx3q5\"}]",
   "kind": "statuspage",
-  "level": "operational",
+  "level": "degraded",
   "name": "MongoDB Atlas",
   "slug": "mongodb",
   "tags": "Database",
@@ -265,7 +265,7 @@
  },
  {
   "changed_at": "2026-11-12T21:43:43+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -277,7 +277,7 @@
  },
  {
   "changed_at": "2026-12-11T04:30:29+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -289,7 +289,7 @@
  },
  {
   "changed_at": "2026-12-11T16:16:31+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -300,12 +300,12 @@
   "url": "https://status.npmjs.org"
  },
  {
-  "changed_at": "2026-12-10T12:04:45+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
-  "headline": "All Systems Operational",
-  "incidents": "[]",
+  "changed_at": "2026-12-14T04:50:35+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
+  "headline": "Elevated error rates in ChatGPT, Codex",
+  "incidents": "[{\"title\": \"Elevated error rates in ChatGPT, Codex\", \"impact\": \"minor\", \"started\": \"2026-12-13T21:43:07Z\", \"url\": \"https://status.openai.com\"}]",
   "kind": "statuspage",
-  "level": "operational",
+  "level": "degraded",
   "name": "OpenAI",
   "slug": "openai",
   "tags": "AI",
@@ -313,7 +313,7 @@
  },
  {
   "changed_at": "2026-11-12T21:43:43+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "No active events",
   "incidents": "[]",
   "kind": "ms_rss",
@@ -325,7 +325,7 @@
  },
  {
   "changed_at": "2026-11-16T21:17:04+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -336,12 +336,12 @@
   "url": "https://www.redditstatus.com"
  },
  {
-  "changed_at": "2026-12-12T21:30:27+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
-  "headline": "Voice Call Failures from Twilio Phone Numbers to Bulgaria (+3 more)",
-  "incidents": "[{\"title\": \"Voice Call Failures from Twilio Phone Numbers to Bulgaria\", \"impact\": \"minor\", \"started\": \"2026-12-11T12:17:08.785-08:00\", \"url\": \"https://stspg.io/ft960bmqwg8g\"}, {\"title\": \"Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt\", \"impact\": \"minor\", \"started\": \"2026-11-30T05:45:49.962-08:00\", \"url\": \"https://stspg.io/mk7xr8wvfwgz\"}, {\"title\": \"Yahoo Spam Report Delays for Email\", \"impact\": \"minor\", \"started\": \"2026-12-11T15:43:44.328-08:00\", \"url\": \"https://stspg.io/trstbj1ln1d7\"}, {\"title\": \"Russia SMS Carrier Maintenance - Volna mobile, UralTel/U-Tel/Ermak RMS, Personnal Communicational and Win Mobile\", \"impact\": \"maintenance\", \"started\": \"2026-12-10T12:00:00.000-08:00\", \"url\": \"https://status.sendgrid.com\"}]",
+  "changed_at": "2026-12-14T04:50:35+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
+  "headline": "WhatsApp Business API Outbound Message Failures (+6 more)",
+  "incidents": "[{\"title\": \"WhatsApp Business API Outbound Message Failures\", \"impact\": \"minor\", \"started\": \"2026-12-13T20:33:22.663-08:00\", \"url\": \"https://stspg.io/2kr4md2yn1vs\"}, {\"title\": \"SMS Delivery Delays from Twilio to Multiple Networks in Netherlands\", \"impact\": \"minor\", \"started\": \"2026-12-13T15:57:20.930-08:00\", \"url\": \"https://stspg.io/yjzvvpy9fjfb\"}, {\"title\": \"Incoming Voice Call Failures for a Subset of Israel Phone Numbers\", \"impact\": \"minor\", \"started\": \"2026-12-13T09:30:52.355-08:00\", \"url\": \"https://stspg.io/f04wm0qrtx3n\"}, {\"title\": \"Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt\", \"impact\": \"minor\", \"started\": \"2026-11-30T05:45:49.962-08:00\", \"url\": \"https://stspg.io/mk7xr8wvfwgz\"}, {\"title\": \"Yahoo Spam Report Delays for Email\", \"impact\": \"minor\", \"started\": \"2026-12-11T15:43:44.328-08:00\", \"url\": \"https://stspg.io/trstbj1ln1d7\"}, {\"title\": \"United Kingdom Account Security Carrier Partner Maintenance - Vodafone\", \"impact\": \"maintenance\", \"started\": \"2026-12-13T15:30:00.000-08:00\", \"url\": \"https://status.sendgrid.com\"}, {\"title\": \"Russia SMS Carrier Maintenance - Volna mobile, UralTel/U-Tel/Ermak RMS, Personnal Communicational and Win Mobile\", \"impact\": \"maintenance\", \"started\": \"2026-12-10T12:00:00.000-08:00\", \"url\": \"https://status.sendgrid.com\"}]",
   "kind": "statuspage",
-  "level": "maintenance",
+  "level": "degraded",
   "name": "SendGrid",
   "slug": "sendgrid",
   "tags": "Email",
@@ -349,7 +349,7 @@
  },
  {
   "changed_at": "2026-11-23T19:33:59+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -361,7 +361,7 @@
  },
  {
   "changed_at": "2026-12-08T20:25:04+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "All Systems Operational",
   "incidents": "[]",
   "kind": "statuspage",
@@ -372,12 +372,12 @@
   "url": "https://status.squarespace.com"
  },
  {
-  "changed_at": "2026-12-12T21:30:27+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
-  "headline": "Voice Call Failures from Twilio Phone Numbers to Bulgaria (+3 more)",
-  "incidents": "[{\"title\": \"Voice Call Failures from Twilio Phone Numbers to Bulgaria\", \"impact\": \"minor\", \"started\": \"2026-12-11T12:17:08.785-08:00\", \"url\": \"https://stspg.io/ft960bmqwg8g\"}, {\"title\": \"Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt\", \"impact\": \"minor\", \"started\": \"2026-11-30T05:45:49.962-08:00\", \"url\": \"https://stspg.io/mk7xr8wvfwgz\"}, {\"title\": \"Yahoo Spam Report Delays for Email\", \"impact\": \"minor\", \"started\": \"2026-12-11T15:43:44.328-08:00\", \"url\": \"https://stspg.io/trstbj1ln1d7\"}, {\"title\": \"Russia SMS Carrier Maintenance - Volna mobile, UralTel/U-Tel/Ermak RMS, Personnal Communicational and Win Mobile\", \"impact\": \"maintenance\", \"started\": \"2026-12-10T12:00:00.000-08:00\", \"url\": \"https://status.twilio.com\"}]",
+  "changed_at": "2026-12-14T04:50:35+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
+  "headline": "WhatsApp Business API Outbound Message Failures (+6 more)",
+  "incidents": "[{\"title\": \"WhatsApp Business API Outbound Message Failures\", \"impact\": \"minor\", \"started\": \"2026-12-13T20:33:22.663-08:00\", \"url\": \"https://stspg.io/2kr4md2yn1vs\"}, {\"title\": \"SMS Delivery Delays from Twilio to Multiple Networks in Netherlands\", \"impact\": \"minor\", \"started\": \"2026-12-13T15:57:20.930-08:00\", \"url\": \"https://stspg.io/yjzvvpy9fjfb\"}, {\"title\": \"Incoming Voice Call Failures for a Subset of Israel Phone Numbers\", \"impact\": \"minor\", \"started\": \"2026-12-13T09:30:52.355-08:00\", \"url\": \"https://stspg.io/f04wm0qrtx3n\"}, {\"title\": \"Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt\", \"impact\": \"minor\", \"started\": \"2026-11-30T05:45:49.962-08:00\", \"url\": \"https://stspg.io/mk7xr8wvfwgz\"}, {\"title\": \"Yahoo Spam Report Delays for Email\", \"impact\": \"minor\", \"started\": \"2026-12-11T15:43:44.328-08:00\", \"url\": \"https://stspg.io/trstbj1ln1d7\"}, {\"title\": \"United Kingdom Account Security Carrier Partner Maintenance - Vodafone\", \"impact\": \"maintenance\", \"started\": \"2026-12-13T15:30:00.000-08:00\", \"url\": \"https://status.twilio.com\"}, {\"title\": \"Russia SMS Carrier Maintenance - Volna mobile, UralTel/U-Tel/Ermak RMS, Personnal Communicational and Win Mobile\", \"impact\": \"maintenance\", \"started\": \"2026-12-10T12:00:00.000-08:00\", \"url\": \"https://status.twilio.com\"}]",
   "kind": "statuspage",
-  "level": "maintenance",
+  "level": "degraded",
   "name": "Twilio",
   "slug": "twilio",
   "tags": "Comms",
@@ -385,7 +385,7 @@
  },
  {
   "changed_at": "2026-12-12T02:39:43+00:00",
-  "checked_at": "2026-12-13T13:56:27+00:00",
+  "checked_at": "2026-12-14T04:50:35+00:00",
   "headline": "Zoom FileServer Release : December, 2026 (No Operational Impact)",
   "incidents": "[{\"title\": \"Zoom FileServer Release : December, 2026 (No Operational Impact)\", \"impact\": \"maintenance\", \"started\": \"2026-12-11T18:00:00.000-08:00\", \"url\": \"https://status.zoom.us\"}]",
   "kind": "statuspage",
