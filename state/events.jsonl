@@ -257,3 +257,6 @@
 {"at": "2026-12-14T21:56:18+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "OpenAI", "slug": "openai", "to_level": "operational"}
 {"at": "2026-12-14T21:56:18+00:00", "from_level": "operational", "headline": "Search errors for some users", "name": "Notion", "slug": "notion", "to_level": "degraded"}
 {"at": "2026-12-14T21:56:18+00:00", "from_level": "degraded", "headline": "Impaired Cluster operations in AWS me-central-1 and AWS me-south-1", "name": "MongoDB Atlas", "slug": "mongodb", "to_level": "operational"}
+{"at": "2026-12-15T15:55:57+00:00", "from_level": "operational", "headline": "Service Issue - Block Storage (BR-GRU) (+1 more)", "name": "Akamai Linode", "slug": "linode", "to_level": "maintenance"}
+{"at": "2026-12-15T15:55:57+00:00", "from_level": "operational", "headline": "Delays opening and sharing files in ChatGPT", "name": "OpenAI", "slug": "openai", "to_level": "degraded"}
+{"at": "2026-12-15T15:55:57+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "Notion", "slug": "notion", "to_level": "operational"}
