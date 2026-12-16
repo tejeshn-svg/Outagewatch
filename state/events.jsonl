@@ -260,3 +260,7 @@
 {"at": "2026-12-15T15:55:57+00:00", "from_level": "operational", "headline": "Service Issue - Block Storage (BR-GRU) (+1 more)", "name": "Akamai Linode", "slug": "linode", "to_level": "maintenance"}
 {"at": "2026-12-15T15:55:57+00:00", "from_level": "operational", "headline": "Delays opening and sharing files in ChatGPT", "name": "OpenAI", "slug": "openai", "to_level": "degraded"}
 {"at": "2026-12-15T15:55:57+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "Notion", "slug": "notion", "to_level": "operational"}
+{"at": "2026-12-16T07:37:07+00:00", "from_level": "maintenance", "headline": "Status feed returned HTTP 403", "name": "Fastly", "slug": "fastly", "to_level": "unknown"}
+{"at": "2026-12-16T07:37:07+00:00", "from_level": "maintenance", "headline": "Service Issue - Block Storage (BR-GRU)", "name": "Akamai Linode", "slug": "linode", "to_level": "operational"}
+{"at": "2026-12-16T07:37:07+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "OpenAI", "slug": "openai", "to_level": "operational"}
+{"at": "2026-12-16T07:37:07+00:00", "from_level": "maintenance", "headline": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center (+1 more)", "name": "Zoom", "slug": "zoom", "to_level": "degraded"}
