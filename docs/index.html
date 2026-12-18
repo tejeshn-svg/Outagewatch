@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OutageWatch &middot; 5 issues</title>
+  <title>OutageWatch &middot; 4 issues</title>
   <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
@@ -34,19 +34,19 @@
 <!-- ===== Summary bar: the single most important element on the page ===== -->
 <section class="summary alarm">
   <div class="summary-count">
-    <strong>5</strong>
+    <strong>4</strong>
     <span>issues</span>
   </div>
   <div class="summary-body">
     
       
-      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, Amazon Web Services, SendGrid, Twilio, Zoom</p>
-      <p><span class="dot" style="background:#6b7280"></span><b>Maintenance:</b> Fastly</p>
+      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, Amazon Web Services, SendGrid, Twilio</p>
+      <p><span class="dot" style="background:#6b7280"></span><b>Maintenance:</b> Fastly, Zoom</p>
       
     
   </div>
   <div class="summary-meta">
-    <span id="checked" data-ts="2026-12-18T18:41:35+00:00">last checked 2026-12-18T18:41:35+00:00</span>
+    <span id="checked" data-ts="2026-12-18T22:28:23+00:00">last checked 2026-12-18T22:28:23+00:00</span>
     <span>33 monitored</span>
   </div>
 </section>
@@ -113,7 +113,7 @@
       </span>
     </div>
 
-    <p class="headline">Incorrect geo location for some Cloudflare WARP users (+2 more)</p>
+    <p class="headline">Incorrect geo location for some Cloudflare WARP users (+1 more)</p>
 
     
     <ul class="incidents">
@@ -121,8 +121,6 @@
         <li><a href="https://www.cloudflarestatus.com/incidents/qknwl1v68721" target="_blank" rel="noopener">Incorrect geo location for some Cloudflare WARP users</a> <em>minor</em></li>
       
         <li><a href="https://www.cloudflarestatus.com/incidents/0ocqieaifg7h" target="_blank" rel="noopener">Changes to Cloudflare Workers are not producing Event Subscription events</a> <em>minor</em></li>
-      
-        <li><a href="https://www.cloudflarestatus.com" target="_blank" rel="noopener">POA (Porto Alegre) on 2026-12-18</a> <em>maintenance</em></li>
       
       
     </ul>
@@ -236,43 +234,6 @@
   </article>
   
   <article class="card service"
-           data-level="degraded"
-           data-tags="Comms"
-           data-issue="1">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">Z</span>
-      <div class="service-id">
-        <h2>Zoom</h2>
-        <a class="service-url" href="https://status.zoom.us" target="_blank" rel="noopener">status.zoom.us</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #fab219">
-        <span class="badge-icon" aria-hidden="true">▲</span>Degraded Performance
-      </span>
-    </div>
-
-    <p class="headline">Service Degradation Affecting Zoom Simulive Webinar (+3 more)</p>
-
-    
-    <ul class="incidents">
-      
-        <li><a href="https://stspg.io/zbrxcnzrgn0k" target="_blank" rel="noopener">Service Degradation Affecting Zoom Simulive Webinar</a> <em>minor</em></li>
-      
-        <li><a href="https://stspg.io/4tpr1q19vhv8" target="_blank" rel="noopener">Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center</a> <em>minor</em></li>
-      
-        <li><a href="https://status.zoom.us" target="_blank" rel="noopener">Network Maintenance in Chennai Datacenter : December 18, 2026</a> <em>maintenance</em></li>
-      
-      <li class="more">+1 more</li>
-    </ul>
-    
-
-    <div class="tags">
-      <span class="tag">Comms</span>
-      <span class="tag since">since 07:37Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
            data-level="maintenance"
            data-tags="Network,CDN"
            data-issue="0">
@@ -288,7 +249,7 @@
       </span>
     </div>
 
-    <p class="headline">Controlled Support Access (CSA) will now default to on (+5 more)</p>
+    <p class="headline">Controlled Support Access (CSA) will now default to on (+6 more)</p>
 
     
     <ul class="incidents">
@@ -299,13 +260,46 @@
       
         <li><a href="https://sta.ac/u/XgOnUTbE" target="_blank" rel="noopener">Upcoming change to post-quantum key exchange default for origin connections</a> <em>Informational</em></li>
       
-      <li class="more">+3 more</li>
+      <li class="more">+4 more</li>
     </ul>
     
 
     <div class="tags">
       <span class="tag">Network</span><span class="tag">CDN</span>
       <span class="tag since">since 18:41Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
+           data-level="maintenance"
+           data-tags="Comms"
+           data-issue="0">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">Z</span>
+      <div class="service-id">
+        <h2>Zoom</h2>
+        <a class="service-url" href="https://status.zoom.us" target="_blank" rel="noopener">status.zoom.us</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #6b7280">
+        <span class="badge-icon" aria-hidden="true">■</span>Maintenance
+      </span>
+    </div>
+
+    <p class="headline">Zoom FileServer Release : December, 2026 (No Operational Impact)</p>
+
+    
+    <ul class="incidents">
+      
+        <li><a href="https://status.zoom.us" target="_blank" rel="noopener">Zoom FileServer Release : December, 2026 (No Operational Impact)</a> <em>maintenance</em></li>
+      
+      
+    </ul>
+    
+
+    <div class="tags">
+      <span class="tag">Comms</span>
+      <span class="tag since">since 22:28Z</span>
     </div>
   </article>
   
