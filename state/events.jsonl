@@ -271,3 +271,4 @@
 {"at": "2026-12-18T18:41:35+00:00", "from_level": "unknown", "headline": "Controlled Support Access (CSA) will now default to on (+5 more)", "name": "Fastly", "slug": "fastly", "to_level": "maintenance"}
 {"at": "2026-12-18T22:28:24+00:00", "from_level": "degraded", "headline": "Zoom FileServer Release : December, 2026 (No Operational Impact)", "name": "Zoom", "slug": "zoom", "to_level": "maintenance"}
 {"at": "2026-12-19T20:25:53+00:00", "from_level": "operational", "headline": "Some users unable to sign in with Apple on the Claude iOS app", "name": "Anthropic", "slug": "anthropic", "to_level": "degraded"}
+{"at": "2026-12-20T01:58:37+00:00", "from_level": "operational", "headline": "Elevated errors and latency across several APIs", "name": "OpenAI", "slug": "openai", "to_level": "partial_outage"}
