@@ -274,3 +274,4 @@
 {"at": "2026-12-20T01:58:37+00:00", "from_level": "operational", "headline": "Elevated errors and latency across several APIs", "name": "OpenAI", "slug": "openai", "to_level": "partial_outage"}
 {"at": "2026-12-20T07:47:07+00:00", "from_level": "partial_outage", "headline": "All Systems Operational", "name": "OpenAI", "slug": "openai", "to_level": "operational"}
 {"at": "2026-12-21T15:38:29+00:00", "from_level": "maintenance", "headline": "All Systems Operational", "name": "Zoom", "slug": "zoom", "to_level": "operational"}
+{"at": "2026-12-21T22:44:19+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "Anthropic", "slug": "anthropic", "to_level": "operational"}
