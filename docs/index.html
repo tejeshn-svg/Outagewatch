@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OutageWatch &middot; 4 issues</title>
+  <title>OutageWatch &middot; 5 issues</title>
   <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
@@ -34,19 +34,19 @@
 <!-- ===== Summary bar: the single most important element on the page ===== -->
 <section class="summary alarm">
   <div class="summary-count">
-    <strong>4</strong>
+    <strong>5</strong>
     <span>issues</span>
   </div>
   <div class="summary-body">
     
       
-      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, Amazon Web Services, SendGrid, Twilio</p>
+      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, Amazon Web Services, Notion, SendGrid, Twilio</p>
       <p><span class="dot" style="background:#6b7280"></span><b>Maintenance:</b> Fastly</p>
       
     
   </div>
   <div class="summary-meta">
-    <span id="checked" data-ts="2026-12-22T10:44:20+00:00">last checked 2026-12-22T10:44:20+00:00</span>
+    <span id="checked" data-ts="2026-12-22T17:42:53+00:00">last checked 2026-12-22T17:42:53+00:00</span>
     <span>33 monitored</span>
   </div>
 </section>
@@ -113,7 +113,7 @@
       </span>
     </div>
 
-    <p class="headline">Incorrect geo location for some Cloudflare WARP users (+3 more)</p>
+    <p class="headline">Incorrect geo location for some Cloudflare WARP users (+2 more)</p>
 
     
     <ul class="incidents">
@@ -122,9 +122,9 @@
       
         <li><a href="https://www.cloudflarestatus.com/incidents/0ocqieaifg7h" target="_blank" rel="noopener">Changes to Cloudflare Workers are not producing Event Subscription events</a> <em>minor</em></li>
       
-        <li><a href="https://www.cloudflarestatus.com" target="_blank" rel="noopener">ORD (Chicago) on 2026-12-22</a> <em>maintenance</em></li>
+        <li><a href="https://www.cloudflarestatus.com" target="_blank" rel="noopener">NRT (Tokyo) on 2026-12-22</a> <em>maintenance</em></li>
       
-      <li class="more">+1 more</li>
+      
     </ul>
     
 
@@ -171,6 +171,39 @@
   
   <article class="card service"
            data-level="degraded"
+           data-tags="SaaS"
+           data-issue="1">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">N</span>
+      <div class="service-id">
+        <h2>Notion</h2>
+        <a class="service-url" href="https://www.notion-status.com" target="_blank" rel="noopener">www.notion-status.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #fab219">
+        <span class="badge-icon" aria-hidden="true">▲</span>Degraded Performance
+      </span>
+    </div>
+
+    <p class="headline">Confluence imports into Notion not working</p>
+
+    
+    <ul class="incidents">
+      
+        <li><a href="https://www.notion-status.com" target="_blank" rel="noopener">Confluence imports into Notion not working</a> <em>minor</em></li>
+      
+      
+    </ul>
+    
+
+    <div class="tags">
+      <span class="tag">SaaS</span>
+      <span class="tag since">since 17:42Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
+           data-level="degraded"
            data-tags="Email"
            data-issue="1">
     <div class="service-head">
@@ -185,14 +218,14 @@
       </span>
     </div>
 
-    <p class="headline">Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia (+1 more)</p>
+    <p class="headline">SMS Delivery Receipt Delays from Twilio to Cogeno Canada (+1 more)</p>
 
     
     <ul class="incidents">
       
-        <li><a href="https://stspg.io/ggt5n7cdcnmz" target="_blank" rel="noopener">Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia</a> <em>minor</em></li>
-      
         <li><a href="https://stspg.io/frbzwytst7vp" target="_blank" rel="noopener">SMS Delivery Receipt Delays from Twilio to Cogeno Canada</a> <em>minor</em></li>
+      
+        <li><a href="https://stspg.io/ggt5n7cdcnmz" target="_blank" rel="noopener">Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia</a> <em>minor</em></li>
       
       
     </ul>
@@ -220,14 +253,14 @@
       </span>
     </div>
 
-    <p class="headline">Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia (+1 more)</p>
+    <p class="headline">SMS Delivery Receipt Delays from Twilio to Cogeno Canada (+1 more)</p>
 
     
     <ul class="incidents">
       
-        <li><a href="https://stspg.io/ggt5n7cdcnmz" target="_blank" rel="noopener">Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia</a> <em>minor</em></li>
-      
         <li><a href="https://stspg.io/frbzwytst7vp" target="_blank" rel="noopener">SMS Delivery Receipt Delays from Twilio to Cogeno Canada</a> <em>minor</em></li>
+      
+        <li><a href="https://stspg.io/ggt5n7cdcnmz" target="_blank" rel="noopener">Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia</a> <em>minor</em></li>
       
       
     </ul>
@@ -871,34 +904,6 @@
     <div class="tags">
       <span class="tag">Monitoring</span>
       <span class="tag since">since 21:43Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
-           data-level="operational"
-           data-tags="SaaS"
-           data-issue="0">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">N</span>
-      <div class="service-id">
-        <h2>Notion</h2>
-        <a class="service-url" href="https://www.notion-status.com" target="_blank" rel="noopener">www.notion-status.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #0ca30c">
-        <span class="badge-icon" aria-hidden="true">●</span>Operational
-      </span>
-    </div>
-
-    <p class="headline">All Systems Operational</p>
-
-    
-      <p class="noissues">No recent issues</p>
-    
-
-    <div class="tags">
-      <span class="tag">SaaS</span>
-      <span class="tag since">since 15:55Z</span>
     </div>
   </article>
   
