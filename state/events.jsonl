@@ -280,3 +280,5 @@
 {"at": "2026-12-22T17:42:53+00:00", "from_level": "operational", "headline": "Confluence imports into Notion not working", "name": "Notion", "slug": "notion", "to_level": "degraded"}
 {"at": "2026-12-22T22:30:26+00:00", "from_level": "maintenance", "headline": "Elevated Volume for Health Checks (+9 more)", "name": "Fastly", "slug": "fastly", "to_level": "degraded"}
 {"at": "2026-12-22T22:30:26+00:00", "from_level": "operational", "headline": "We are currently experiencing issues with OneDrive connections", "name": "Dropbox", "slug": "dropbox", "to_level": "degraded"}
+{"at": "2026-12-23T02:52:51+00:00", "from_level": "degraded", "headline": "Data Center Capacity Expansion for Milan (BGY)  (+8 more)", "name": "Fastly", "slug": "fastly", "to_level": "maintenance"}
+{"at": "2026-12-23T02:52:51+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "Dropbox", "slug": "dropbox", "to_level": "operational"}
