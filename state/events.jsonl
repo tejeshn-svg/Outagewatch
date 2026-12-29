@@ -284,3 +284,4 @@
 {"at": "2026-12-23T02:52:51+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "Dropbox", "slug": "dropbox", "to_level": "operational"}
 {"at": "2026-12-23T16:49:45+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "Notion", "slug": "notion", "to_level": "operational"}
 {"at": "2026-12-28T20:59:50+00:00", "from_level": "operational", "headline": "Service Degradation Affecting Zoom Android clients downloaded through Intune.", "name": "Zoom", "slug": "zoom", "to_level": "degraded"}
+{"at": "2026-12-29T03:34:41+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "Zoom", "slug": "zoom", "to_level": "operational"}
