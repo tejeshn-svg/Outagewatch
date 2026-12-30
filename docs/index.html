@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OutageWatch &middot; 5 issues</title>
+  <title>OutageWatch &middot; 3 issues</title>
   <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
@@ -34,19 +34,19 @@
 <!-- ===== Summary bar: the single most important element on the page ===== -->
 <section class="summary alarm">
   <div class="summary-count">
-    <strong>5</strong>
+    <strong>3</strong>
     <span>issues</span>
   </div>
   <div class="summary-body">
     
       
-      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, Amazon Web Services, GitHub, SendGrid, Twilio</p>
-      <p><span class="dot" style="background:#6b7280"></span><b>Maintenance:</b> Fastly</p>
+      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, Amazon Web Services, GitHub</p>
+      <p><span class="dot" style="background:#6b7280"></span><b>Maintenance:</b> Fastly, SendGrid, Twilio</p>
       
     
   </div>
   <div class="summary-meta">
-    <span id="checked" data-ts="2026-12-30T15:00:15+00:00">last checked 2026-12-30T15:00:15+00:00</span>
+    <span id="checked" data-ts="2026-12-30T21:15:49+00:00">last checked 2026-12-30T21:15:49+00:00</span>
     <span>33 monitored</span>
   </div>
 </section>
@@ -113,14 +113,12 @@
       </span>
     </div>
 
-    <p class="headline">Incorrect geo location for some Cloudflare WARP users (+1 more)</p>
+    <p class="headline">Incorrect geo location for some Cloudflare WARP users</p>
 
     
     <ul class="incidents">
       
         <li><a href="https://www.cloudflarestatus.com/incidents/qknwl1v68721" target="_blank" rel="noopener">Incorrect geo location for some Cloudflare WARP users</a> <em>minor</em></li>
-      
-        <li><a href="https://www.cloudflarestatus.com/incidents/0ocqieaifg7h" target="_blank" rel="noopener">Changes to Cloudflare Workers are not producing Event Subscription events</a> <em>minor</em></li>
       
       
     </ul>
@@ -183,12 +181,12 @@
       </span>
     </div>
 
-    <p class="headline">Delays in Actions runner group updates</p>
+    <p class="headline">Run start delays for Actions runners</p>
 
     
     <ul class="incidents">
       
-        <li><a href="https://stspg.io/hzv1n1cjyqfg" target="_blank" rel="noopener">Delays in Actions runner group updates</a> <em>minor</em></li>
+        <li><a href="https://stspg.io/8nth7qgx66br" target="_blank" rel="noopener">Run start delays for Actions runners</a> <em>minor</em></li>
       
       
     </ul>
@@ -197,72 +195,6 @@
     <div class="tags">
       <span class="tag">DevTools</span>
       <span class="tag since">since 15:00Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
-           data-level="degraded"
-           data-tags="Email"
-           data-issue="1">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">S</span>
-      <div class="service-id">
-        <h2>SendGrid</h2>
-        <a class="service-url" href="https://status.sendgrid.com" target="_blank" rel="noopener">status.sendgrid.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #fab219">
-        <span class="badge-icon" aria-hidden="true">▲</span>Degraded Performance
-      </span>
-    </div>
-
-    <p class="headline">Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia</p>
-
-    
-    <ul class="incidents">
-      
-        <li><a href="https://stspg.io/ggt5n7cdcnmz" target="_blank" rel="noopener">Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia</a> <em>minor</em></li>
-      
-      
-    </ul>
-    
-
-    <div class="tags">
-      <span class="tag">Email</span>
-      <span class="tag since">since 04:50Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
-           data-level="degraded"
-           data-tags="Comms"
-           data-issue="1">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">T</span>
-      <div class="service-id">
-        <h2>Twilio</h2>
-        <a class="service-url" href="https://status.twilio.com" target="_blank" rel="noopener">status.twilio.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #fab219">
-        <span class="badge-icon" aria-hidden="true">▲</span>Degraded Performance
-      </span>
-    </div>
-
-    <p class="headline">Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia</p>
-
-    
-    <ul class="incidents">
-      
-        <li><a href="https://stspg.io/ggt5n7cdcnmz" target="_blank" rel="noopener">Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia</a> <em>minor</em></li>
-      
-      
-    </ul>
-    
-
-    <div class="tags">
-      <span class="tag">Comms</span>
-      <span class="tag since">since 04:50Z</span>
     </div>
   </article>
   
@@ -300,6 +232,76 @@
     <div class="tags">
       <span class="tag">Network</span><span class="tag">CDN</span>
       <span class="tag since">since 02:52Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
+           data-level="maintenance"
+           data-tags="Email"
+           data-issue="0">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">S</span>
+      <div class="service-id">
+        <h2>SendGrid</h2>
+        <a class="service-url" href="https://status.sendgrid.com" target="_blank" rel="noopener">status.sendgrid.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #6b7280">
+        <span class="badge-icon" aria-hidden="true">■</span>Maintenance
+      </span>
+    </div>
+
+    <p class="headline">Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia (+1 more)</p>
+
+    
+    <ul class="incidents">
+      
+        <li><a href="https://stspg.io/ggt5n7cdcnmz" target="_blank" rel="noopener">Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia</a> <em>minor</em></li>
+      
+        <li><a href="https://status.sendgrid.com" target="_blank" rel="noopener">Russia SMS Carrier Maintenance - Tele2</a> <em>maintenance</em></li>
+      
+      
+    </ul>
+    
+
+    <div class="tags">
+      <span class="tag">Email</span>
+      <span class="tag since">since 21:15Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
+           data-level="maintenance"
+           data-tags="Comms"
+           data-issue="0">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">T</span>
+      <div class="service-id">
+        <h2>Twilio</h2>
+        <a class="service-url" href="https://status.twilio.com" target="_blank" rel="noopener">status.twilio.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #6b7280">
+        <span class="badge-icon" aria-hidden="true">■</span>Maintenance
+      </span>
+    </div>
+
+    <p class="headline">Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia (+1 more)</p>
+
+    
+    <ul class="incidents">
+      
+        <li><a href="https://stspg.io/ggt5n7cdcnmz" target="_blank" rel="noopener">Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia</a> <em>minor</em></li>
+      
+        <li><a href="https://status.twilio.com" target="_blank" rel="noopener">Russia SMS Carrier Maintenance - Tele2</a> <em>maintenance</em></li>
+      
+      
+    </ul>
+    
+
+    <div class="tags">
+      <span class="tag">Comms</span>
+      <span class="tag since">since 21:15Z</span>
     </div>
   </article>
   
