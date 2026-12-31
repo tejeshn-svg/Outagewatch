@@ -293,3 +293,4 @@
 {"at": "2026-12-31T01:45:01+00:00", "from_level": "maintenance", "headline": "Voice Call Audio Quality Degradation between Twilio Phone Numbers and Multiple Networks in Colombia", "name": "SendGrid", "slug": "sendgrid", "to_level": "operational"}
 {"at": "2026-12-31T08:39:01+00:00", "from_level": "operational", "headline": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia (+1 more)", "name": "Twilio", "slug": "twilio", "to_level": "degraded"}
 {"at": "2026-12-31T08:39:01+00:00", "from_level": "operational", "headline": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia (+1 more)", "name": "SendGrid", "slug": "sendgrid", "to_level": "degraded"}
+{"at": "2026-12-31T22:18:04+00:00", "from_level": "operational", "headline": "Some purchases in the Claude iOS app failed or were delayed", "name": "Anthropic", "slug": "anthropic", "to_level": "degraded"}
