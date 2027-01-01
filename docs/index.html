@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>OutageWatch &middot; 5 issues</title>
+  <title>OutageWatch &middot; 4 issues</title>
   <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
@@ -34,19 +34,19 @@
 <!-- ===== Summary bar: the single most important element on the page ===== -->
 <section class="summary alarm">
   <div class="summary-count">
-    <strong>5</strong>
+    <strong>4</strong>
     <span>issues</span>
   </div>
   <div class="summary-body">
     
       
-      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, Amazon Web Services, Notion, SendGrid, Twilio</p>
+      <p><span class="dot" style="background:#fab219"></span><b>Degraded:</b> Cloudflare, Amazon Web Services, SendGrid, Twilio</p>
       <p><span class="dot" style="background:#6b7280"></span><b>Maintenance:</b> Fastly</p>
       
     
   </div>
   <div class="summary-meta">
-    <span id="checked" data-ts="2027-01-01T10:37:48+00:00">last checked 2027-01-01T10:37:48+00:00</span>
+    <span id="checked" data-ts="2027-01-01T18:29:55+00:00">last checked 2027-01-01T18:29:55+00:00</span>
     <span>33 monitored</span>
   </div>
 </section>
@@ -113,10 +113,12 @@
       </span>
     </div>
 
-    <p class="headline">Incorrect geo location for some Cloudflare WARP users</p>
+    <p class="headline">Elevated R2 Latency (+1 more)</p>
 
     
     <ul class="incidents">
+      
+        <li><a href="https://www.cloudflarestatus.com/incidents/j3evxpmhjttq" target="_blank" rel="noopener">Elevated R2 Latency</a> <em>minor</em></li>
       
         <li><a href="https://www.cloudflarestatus.com/incidents/qknwl1v68721" target="_blank" rel="noopener">Incorrect geo location for some Cloudflare WARP users</a> <em>minor</em></li>
       
@@ -162,39 +164,6 @@
     <div class="tags">
       <span class="tag">Cloud</span><span class="tag">AMZN</span>
       <span class="tag since">since 21:43Z</span>
-    </div>
-  </article>
-  
-  <article class="card service"
-           data-level="degraded"
-           data-tags="SaaS"
-           data-issue="1">
-    <div class="service-head">
-      <span class="avatar" aria-hidden="true">N</span>
-      <div class="service-id">
-        <h2>Notion</h2>
-        <a class="service-url" href="https://www.notion-status.com" target="_blank" rel="noopener">www.notion-status.com</a>
-      </div>
-      <!-- icon + text, never colour alone -->
-      <span class="badge" style="--c: #fab219">
-        <span class="badge-icon" aria-hidden="true">▲</span>Degraded Performance
-      </span>
-    </div>
-
-    <p class="headline">PDF imports temporarily unavailable</p>
-
-    
-    <ul class="incidents">
-      
-        <li><a href="https://www.notion-status.com" target="_blank" rel="noopener">PDF imports temporarily unavailable</a> <em>minor</em></li>
-      
-      
-    </ul>
-    
-
-    <div class="tags">
-      <span class="tag">SaaS</span>
-      <span class="tag since">since 10:37Z</span>
     </div>
   </article>
   
@@ -900,6 +869,34 @@
     <div class="tags">
       <span class="tag">Monitoring</span>
       <span class="tag since">since 21:43Z</span>
+    </div>
+  </article>
+  
+  <article class="card service"
+           data-level="operational"
+           data-tags="SaaS"
+           data-issue="0">
+    <div class="service-head">
+      <span class="avatar" aria-hidden="true">N</span>
+      <div class="service-id">
+        <h2>Notion</h2>
+        <a class="service-url" href="https://www.notion-status.com" target="_blank" rel="noopener">www.notion-status.com</a>
+      </div>
+      <!-- icon + text, never colour alone -->
+      <span class="badge" style="--c: #0ca30c">
+        <span class="badge-icon" aria-hidden="true">●</span>Operational
+      </span>
+    </div>
+
+    <p class="headline">All Systems Operational</p>
+
+    
+      <p class="noissues">No recent issues</p>
+    
+
+    <div class="tags">
+      <span class="tag">SaaS</span>
+      <span class="tag since">since 18:29Z</span>
     </div>
   </article>
   
