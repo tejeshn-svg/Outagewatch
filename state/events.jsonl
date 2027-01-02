@@ -301,3 +301,5 @@
 {"at": "2027-01-01T10:37:48+00:00", "from_level": "operational", "headline": "MMS Delivery Receipt Delays from Twilio to T-Mobile United States (+1 more)", "name": "SendGrid", "slug": "sendgrid", "to_level": "degraded"}
 {"at": "2027-01-01T10:37:48+00:00", "from_level": "operational", "headline": "PDF imports temporarily unavailable", "name": "Notion", "slug": "notion", "to_level": "degraded"}
 {"at": "2027-01-01T18:29:55+00:00", "from_level": "degraded", "headline": "All Systems Operational", "name": "Notion", "slug": "notion", "to_level": "operational"}
+{"at": "2027-01-02T00:00:27+00:00", "from_level": "degraded", "headline": "MMS Delivery Receipt Delays from Twilio to T-Mobile United States", "name": "Twilio", "slug": "twilio", "to_level": "operational"}
+{"at": "2027-01-02T00:00:27+00:00", "from_level": "degraded", "headline": "MMS Delivery Receipt Delays from Twilio to T-Mobile United States", "name": "SendGrid", "slug": "sendgrid", "to_level": "operational"}
